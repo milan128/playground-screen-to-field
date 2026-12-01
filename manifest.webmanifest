@@ -1,0 +1,17 @@
+{
+  "name": "Playground: From Screen to Field",
+  "short_name": "Playground",
+  "description": "Getting kids off screens and into real-world sports, play, and outdoor activities.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFFDF8",
+  "theme_color": "#FF595E",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

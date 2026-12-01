@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FF595E" />
+  <meta name="description" content="Students Area — Playground: From Screen to Field. Discover outdoor quests, sports games, and play streaks." />
+  <title>Students — Playground: From Screen to Field</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body data-page="students">
+  <!-- Top Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" aria-label="Playground home">
+        <span class="brand-lockup brand-lockup--nav">
+          <span class="brand-wordmark" aria-hidden="true">
+            <span class="l1">P</span><span class="l2">l</span><span class="l3">a</span><span class="l4">y</span><span class="l5">g</span><span class="l6">r</span><span class="l7">o</span><span class="l8">u</span><span class="l9">n</span><span class="l10">d</span>
+          </span>
+          <svg class="brand-underline" viewBox="0 0 220 10" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="nav-grad-s" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FF595E" />
+                <stop offset="35%" stop-color="#F5B700" />
+                <stop offset="70%" stop-color="#2EB85C" />
+                <stop offset="100%" stop-color="#7209B7" />
+              </linearGradient>
+            </defs>
+            <path d="M 3 5 Q 65 1, 112 5 T 217 4" stroke="url(#nav-grad-s)" stroke-width="4.2" stroke-linecap="round" />
+          </svg>
+          <span class="brand-tagline">from screen to field</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Portal navigation">
+        <a href="./students.html" class="nav-pill is-active" data-role="students"><span class="nav-dot nav-dot--students"></span>Students</a>
+        <a href="./parents.html" class="nav-pill" data-role="parents"><span class="nav-dot nav-dot--parents"></span>Parents</a>
+        <a href="./institutions.html" class="nav-pill" data-role="institutions"><span class="nav-dot nav-dot--institutions"></span>Institutions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="subpage-main">
+    <div class="container">
+      <a href="./index.html" class="back-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <path d="m12 19-7-7 7-7"></path>
+        </svg>
+        Back to Main Screen
+      </a>
+
+      <!-- Students Hero -->
+      <section class="role-hero">
+        <div>
+          <span class="role-badge">Students Portal</span>
+          <h1>Put down the screen. Step onto the field.</h1>
+          <p>
+            Join local pickup games, complete daily outdoor sports challenges, and earn real-world play streaks with friends in your neighborhood and school.
+          </p>
+          <div class="hero-actions">
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-open-modal
+              data-modal-role="Students"
+              data-modal-title="Join Playground for Students"
+              data-modal-desc="Claim your student spot and get early access to local outdoor quests, pickup games, and play badges."
+            >
+              Get Started Free
+            </button>
+            <a href="#play-quests" class="btn btn-secondary">Preview Today's Quests</a>
+          </div>
+        </div>
+
+        <aside class="hero-stat-panel" aria-label="Student play preview stats">
+          <p class="stat-panel-title">
+            Your Play Snapshot
+            <span>Live Preview</span>
+          </p>
+          <div class="stat-grid">
+            <div class="stat-box">
+              <div class="stat-value" id="student-field-mins">120m</div>
+              <div class="stat-label">Weekly Field Time</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value" id="student-joined-count">1</div>
+              <div class="stat-label">Quests Joined</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">5 Days</div>
+              <div class="stat-label">Outdoor Streak</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">4 Badges</div>
+              <div class="stat-label">Unlocked</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Interactive Preview: Today's Outdoor Quests -->
+      <section class="section-block" id="play-quests">
+        <div class="section-header">
+          <div>
+            <h2>Explore Outdoor Play Quests</h2>
+            <p>Tap a category and click <strong>I'm In</strong> to watch your Field Time update live.</p>
+          </div>
+        </div>
+
+        <div class="preview-panel">
+          <div class="filter-tabs" role="tablist" aria-label="Filter outdoor quests">
+            <button type="button" class="filter-tab is-active" data-student-filter="all">All Quests</button>
+            <button type="button" class="filter-tab" data-student-filter="sports">Team Sports</button>
+            <button type="button" class="filter-tab" data-student-filter="outdoor">Outdoor Games</button>
+            <button type="button" class="filter-tab" data-student-filter="skills">Solo Skills</button>
+          </div>
+
+          <div class="preview-cards">
+            <article class="activity-card is-joined" data-activity-category="sports" data-activity-mins="45">
+              <div class="activity-meta">
+                <span class="activity-pill">Team Sports</span>
+                <span class="activity-time">Today &bull; 4:30 PM</span>
+              </div>
+              <h3>5v5 Park Soccer</h3>
+              <p>Friendly mixed-age pickup match at Oakwood Meadow Field. Bring cleats or sneakers!</p>
+              <div class="activity-footer">
+                <span>+45 Field Mins</span>
+                <button type="button" class="join-btn" data-join-activity>Joined!</button>
+              </div>
+            </article>
+
+            <article class="activity-card" data-activity-category="sports" data-activity-mins="40">
+              <div class="activity-meta">
+                <span class="activity-pill">Team Sports</span>
+                <span class="activity-time">Today &bull; 5:15 PM</span>
+              </div>
+              <h3>3v3 Half-Court Hoops</h3>
+              <p>Fast-paced shootaround and friendly 3-on-3 games at Riverside Courts.</p>
+              <div class="activity-footer">
+                <span>+40 Field Mins</span>
+                <button type="button" class="join-btn" data-join-activity>I'm In</button>
+              </div>
+            </article>
+
+            <article class="activity-card" data-activity-category="outdoor" data-activity-mins="35">
+              <div class="activity-meta">
+                <span class="activity-pill">Outdoor Games</span>
+                <span class="activity-time">Tomorrow &bull; 4:00 PM</span>
+              </div>
+              <h3>Capture the Flag Sprint</h3>
+              <p>Big-group neighborhood showdown on the North Commons lawn. All skill levels welcome.</p>
+              <div class="activity-footer">
+                <span>+35 Field Mins</span>
+                <button type="button" class="join-btn" data-join-activity>I'm In</button>
+              </div>
+            </article>
+
+            <article class="activity-card" data-activity-category="skills" data-activity-mins="25">
+              <div class="activity-meta">
+                <span class="activity-pill">Solo Skills</span>
+                <span class="activity-time">Anytime</span>
+              </div>
+              <h3>100-Juggle Ball Challenge</h3>
+              <p>Practice footwork or dribbling outdoors for 25 minutes to earn your First Touch badge.</p>
+              <div class="activity-footer">
+                <span>+25 Field Mins</span>
+                <button type="button" class="join-btn" data-join-activity>I'm In</button>
+              </div>
+            </article>
+
+            <article class="activity-card" data-activity-category="outdoor" data-activity-mins="50">
+              <div class="activity-meta">
+                <span class="activity-pill">Outdoor Games</span>
+                <span class="activity-time">Sat &bull; 10:00 AM</span>
+              </div>
+              <h3>Neighborhood Trail Ride</h3>
+              <p>Group bike loop through Maple Park Trail with water stops and sprint checkpoints.</p>
+              <div class="activity-footer">
+                <span>+50 Field Mins</span>
+                <button type="button" class="join-btn" data-join-activity>I'm In</button>
+              </div>
+            </article>
+
+            <article class="activity-card" data-activity-category="skills" data-activity-mins="30">
+              <div class="activity-meta">
+                <span class="activity-pill">Solo Skills</span>
+                <span class="activity-time">Anytime</span>
+              </div>
+              <h3>Backyard Speed Ladder</h3>
+              <p>Quick agility drills outside — trade 30 minutes of scrolling for real game speed.</p>
+              <div class="activity-footer">
+                <span>+30 Field Mins</span>
+                <button type="button" class="join-btn" data-join-activity>I'm In</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Role Features -->
+      <section class="section-block">
+        <div class="section-header">
+          <div>
+            <h2>Built to make outdoor play irresistible</h2>
+            <p>Everything students need to connect, play safely, and level up in the real world.</p>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3>Real-World Badges</h3>
+            <p>Unlock fun milestones for trying new sports, completing weekly streaks, and showing great sportsmanship.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Play With Friends</h3>
+            <p>See which schoolmates and teammates are heading to the park or after-school field sessions.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Screen-to-Field Swaps</h3>
+            <p>Convert idle screen minutes into real outdoor challenges that keep every afternoon energizing.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom CTA -->
+      <section class="cta-banner">
+        <div>
+          <h2>Ready to start your streak?</h2>
+          <p>Sign up for early student access on web and get notified when the Playground mobile app launches.</p>
+        </div>
+        <button
+          type="button"
+          class="btn btn-white"
+          data-open-modal
+          data-modal-role="Students"
+          data-modal-title="Get Started as a Student"
+          data-modal-desc="Leave your email to unlock your Playground student profile when your local fields go live."
+        >
+          Get Started
+        </button>
+      </section>
+
+      <!-- Switch Portals -->
+      <div class="other-portals">
+        <span>Exploring another area?</span>
+        <div class="other-portals-links">
+          <a href="./parents.html" class="btn btn-outline">Go to Parents Area</a>
+          <a href="./institutions.html" class="btn btn-outline">Go to Institutions Area</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Playground: From Screen to Field &bull; Students Area</div>
+  </footer>
+
+  <!-- Mobile Bottom Nav -->
+  <nav class="mobile-tabbar" aria-label="Mobile navigation">
+    <a href="./index.html" class="mobile-tab" data-tab="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      Home
+    </a>
+    <a href="./students.html" class="mobile-tab is-active" data-tab="students">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8"/><path d="M3.6 15h16.8"/></svg>
+      Students
+    </a>
+    <a href="./parents.html" class="mobile-tab" data-tab="parents">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg>
+      Parents
+    </a>
+    <a href="./institutions.html" class="mobile-tab" data-tab="institutions">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>
+      Institutions
+    </a>
+  </nav>
+
+  <!-- Get Started Modal -->
+  <div class="modal-backdrop" id="get-started-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      <h3 id="modal-title">Join Playground</h3>
+      <p id="modal-desc">Tell us where to send your early access invite.</p>
+
+      <form id="modal-form">
+        <input type="hidden" id="modal-role" name="role" value="Students" />
+        <div class="form-field">
+          <label for="user-name">Your Name</label>
+          <input type="text" id="user-name" required placeholder="e.g., Alex Rivera" />
+        </div>
+        <div class="form-field">
+          <label for="user-email">Email Address</label>
+          <input type="email" id="user-email" required placeholder="alex@example.com" />
+        </div>
+        <div class="form-field">
+          <label for="user-sport">Favorite Activity</label>
+          <select id="user-sport">
+            <option>Soccer / Football</option>
+            <option>Basketball</option>
+            <option>Outdoor Games &amp; Tag</option>
+            <option>Cycling &amp; Running</option>
+            <option>Everything Outdoors!</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Save My Spot</button>
+      </form>
+
+      <div class="modal-success" id="modal-success">
+        <div class="success-badge">&#10003;</div>
+        <h3>You're on the roster!</h3>
+        <p>We've saved your spot in the Playground Students Area. See you on the field!</p>
+        <button type="button" class="btn btn-secondary" data-close-modal>Back to Preview</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
