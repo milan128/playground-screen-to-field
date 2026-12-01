@@ -1,1 +1,17 @@
-<svg></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBF2"/>
+      <stop offset="100%" stop-color="#EEF8FF"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF595E"/>
+      <stop offset="35%" stop-color="#FFCA3A"/>
+      <stop offset="70%" stop-color="#38B000"/>
+      <stop offset="100%" stop-color="#1982C4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="32" y="42" text-anchor="middle" font-family="'Fredoka', 'SF Pro Rounded', ui-rounded, sans-serif" font-weight="700" font-size="38" fill="#FF595E">P</text>
+  <path d="M 14 50 Q 32 46 50 49" fill="none" stroke="url(#bar)" stroke-width="5" stroke-linecap="round"/>
+</svg>
