@@ -56,9 +56,347 @@
         </h1>
 
         <p class="home-subtitle">
-          Turning everyday screen time into real-world sports, outdoor adventures, and joyful active play. Choose your area below to step onto the field.
+          Turning everyday screen time into real-world sports, outdoor adventures, and joyful active play. Discover your best football position below or jump straight into your area.
         </p>
       </header>
+
+      <!-- Interactive Football Position Finder (Top of Main Screen) -->
+      <section class="position-quiz-section" id="position-quiz" aria-labelledby="quiz-heading">
+        <div class="quiz-shell">
+          <!-- Questionnaire Form Wrapper -->
+          <div id="quiz-form-wrapper">
+            <div class="quiz-top-header">
+              <div>
+                <span class="quiz-kicker">Interactive Scout Quiz</span>
+                <h2 id="quiz-heading">Find Your Football Position!</h2>
+                <p>Answer 4 quick rounds to unlock your Scout Card, pitch map, and 6 world-famous players who play your role.</p>
+              </div>
+              <div class="quiz-step-dots" aria-label="Quiz progress steps">
+                <span class="step-dot is-active" data-step-dot="1">1</span>
+                <span class="step-dot" data-step-dot="2">2</span>
+                <span class="step-dot" data-step-dot="3">3</span>
+                <span class="step-dot" data-step-dot="4">4</span>
+              </div>
+            </div>
+
+            <div class="quiz-progress-meta">
+              <span id="quiz-step-label">Round 1 of 4 — Your Football Identity</span>
+              <span>Takes ~60 seconds</span>
+            </div>
+            <div class="quiz-progress-track" aria-hidden="true">
+              <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+            </div>
+
+            <form id="quiz-form" novalidate>
+              <!-- ROUND 1: Football Identity -->
+              <div class="quiz-step-panel is-active" data-quiz-step="1">
+                <div class="quiz-grid-2">
+                  <div class="quiz-q-block">
+                    <label class="quiz-q-label" for="quiz-name">
+                      <span class="quiz-q-num">1</span> What is your name?
+                    </label>
+                    <input type="text" id="quiz-name" class="quiz-input" placeholder="Enter your name" autocomplete="given-name" required />
+                  </div>
+
+                  <div class="quiz-q-block">
+                    <label class="quiz-q-label" for="quiz-fav-player">
+                      <span class="quiz-q-num">2</span> Who is your favourite football player?
+                    </label>
+                    <input type="text" id="quiz-fav-player" class="quiz-input" placeholder="e.g., Lionel Messi, Mbappé, Bellingham..." />
+                  </div>
+
+                  <div class="quiz-q-block">
+                    <label class="quiz-q-label" for="quiz-club">
+                      <span class="quiz-q-num">3</span> Which football club do you support?
+                    </label>
+                    <input type="text" id="quiz-club" class="quiz-input" placeholder="Type any club or tap a quick pick" />
+                    <div class="quick-chips" aria-label="Popular football clubs">
+                      <button type="button" class="quick-chip" data-quick-fill="quiz-club" data-value="Real Madrid">Real Madrid</button>
+                      <button type="button" class="quick-chip" data-quick-fill="quiz-club" data-value="Barcelona">Barcelona</button>
+                      <button type="button" class="quick-chip" data-quick-fill="quiz-club" data-value="Arsenal">Arsenal</button>
+                      <button type="button" class="quick-chip" data-quick-fill="quiz-club" data-value="Liverpool">Liverpool</button>
+                      <button type="button" class="quick-chip" data-quick-fill="quiz-club" data-value="Man City">Man City</button>
+                      <button type="button" class="quick-chip" data-quick-fill="quiz-club" data-value="Man United">Man United</button>
+                    </div>
+                  </div>
+
+                  <div class="quiz-q-block">
+                    <label class="quiz-q-label" for="quiz-country">
+                      <span class="quiz-q-num">4</span> Which country will you support in the FIFA World Cup?
+                    </label>
+                    <input type="text" id="quiz-country" class="quiz-input" placeholder="Type any nation or tap a quick pick" />
+                    <div class="quick-chips" aria-label="Popular World Cup nations">
+                      <button type="button" class="quick-chip" data-quick-fill="quiz-country" data-value="Argentina">Argentina</button>
+                      <button type="button" class="quick-chip" data-quick-fill="quiz-country" data-value="Brazil">Brazil</button>
+                      <button type="button" class="quick-chip" data-quick-fill="quiz-country" data-value="France">France</button>
+                      <button type="button" class="quick-chip" data-quick-fill="quiz-country" data-value="Spain">Spain</button>
+                      <button type="button" class="quick-chip" data-quick-fill="quiz-country" data-value="England">England</button>
+                      <button type="button" class="quick-chip" data-quick-fill="quiz-country" data-value="Portugal">Portugal</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ROUND 2: Game Experience & Strong Foot -->
+              <div class="quiz-step-panel" data-quiz-step="2">
+                <div class="quiz-q-block">
+                  <span class="quiz-q-label"><span class="quiz-q-num">5</span> Which football position do you like to play?</span>
+                  <div class="option-grid">
+                    <label class="option-card">
+                      <input type="radio" name="preferredPosition" value="striker" />
+                      <strong>Striker / Forward</strong>
+                      <span>Leading the attack &amp; finishing</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="preferredPosition" value="winger" />
+                      <strong>Winger</strong>
+                      <span>Fast runs &amp; 1v1 dribbles out wide</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="preferredPosition" value="midfielder" />
+                      <strong>Midfielder</strong>
+                      <span>Passing, vision &amp; linking play</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="preferredPosition" value="defender" />
+                      <strong>Defender</strong>
+                      <span>Tackling &amp; shutting down attacks</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="preferredPosition" value="goalkeeper" />
+                      <strong>Goalkeeper</strong>
+                      <span>Diving saves &amp; guarding the net</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="preferredPosition" value="unsure" />
+                      <strong>Not Sure Yet</strong>
+                      <span>Surprise me with my best fit!</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="quiz-q-block">
+                  <span class="quiz-q-label"><span class="quiz-q-num">6</span> Which foot do you use most: right, left, or both?</span>
+                  <div class="option-grid">
+                    <label class="option-card">
+                      <input type="radio" name="preferredFoot" value="right" />
+                      <strong>Right Foot</strong>
+                      <span>Stronger striking &amp; control on right</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="preferredFoot" value="left" />
+                      <strong>Left Foot</strong>
+                      <span>Natural left-footed magic</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="preferredFoot" value="both" />
+                      <strong>Both Feet</strong>
+                      <span>Comfortable switching left or right</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="quiz-grid-2">
+                  <div class="quiz-q-block">
+                    <span class="quiz-q-label"><span class="quiz-q-num">7</span> How often do you play football?</span>
+                    <div class="option-grid option-grid--2">
+                      <label class="option-card">
+                        <input type="radio" name="playFrequency" value="daily" />
+                        <strong>Every Day</strong>
+                        <span>Ball at my feet daily</span>
+                      </label>
+                      <label class="option-card">
+                        <input type="radio" name="playFrequency" value="several" />
+                        <strong>3–5× a Week</strong>
+                        <span>Regular practice &amp; games</span>
+                      </label>
+                      <label class="option-card">
+                        <input type="radio" name="playFrequency" value="weekly" />
+                        <strong>1–2× a Week</strong>
+                        <span>Weekend or park sessions</span>
+                      </label>
+                      <label class="option-card">
+                        <input type="radio" name="playFrequency" value="starting" />
+                        <strong>Just Starting</strong>
+                        <span>Excited to play more!</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="quiz-q-block">
+                    <span class="quiz-q-label"><span class="quiz-q-num">8</span> Have you ever played in a football match or tournament?</span>
+                    <div class="option-grid option-grid--2">
+                      <label class="option-card">
+                        <input type="radio" name="matchExperience" value="tournaments" />
+                        <strong>Yes — Tournaments</strong>
+                        <span>League or cup competitions</span>
+                      </label>
+                      <label class="option-card">
+                        <input type="radio" name="matchExperience" value="school" />
+                        <strong>Yes — School / Club</strong>
+                        <span>Organized team matches</span>
+                      </label>
+                      <label class="option-card">
+                        <input type="radio" name="matchExperience" value="friendly" />
+                        <strong>Friendly Games</strong>
+                        <span>Park &amp; neighborhood matches</span>
+                      </label>
+                      <label class="option-card">
+                        <input type="radio" name="matchExperience" value="not_yet" />
+                        <strong>Not Yet</strong>
+                        <span>Can't wait for my first one!</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ROUND 3: Speed & Skills Arsenal -->
+              <div class="quiz-step-panel" data-quiz-step="3">
+                <div class="quiz-q-block">
+                  <span class="quiz-q-label"><span class="quiz-q-num">9</span> How fast do you think you are?</span>
+                  <div class="option-grid option-grid--4">
+                    <label class="option-card">
+                      <input type="radio" name="speed" value="lightning" />
+                      <strong>Lightning Fast</strong>
+                      <span>I outrun almost everyone</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="speed" value="quick" />
+                      <strong>Pretty Quick</strong>
+                      <span>Sharp bursts &amp; agile turns</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="speed" value="steady" />
+                      <strong>Steady &amp; Strong</strong>
+                      <span>Balanced pace &amp; stamina</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="speed" value="tactical" />
+                      <strong>Smart &amp; Calm</strong>
+                      <span>I win with positioning &amp; IQ</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="quiz-q-block">
+                  <span class="quiz-q-label"><span class="quiz-q-num">10</span> What football skills can you do? Pick all that fit &amp; list any extra ones!</span>
+                  <div class="skills-grid" role="group" aria-label="Football skills">
+                    <label class="skill-chip"><input type="checkbox" name="skills" value="dribbling" />Dribbling &amp; Tricks</label>
+                    <label class="skill-chip"><input type="checkbox" name="skills" value="shooting" />Powerful Shooting</label>
+                    <label class="skill-chip"><input type="checkbox" name="skills" value="passing" />Through Passes &amp; Vision</label>
+                    <label class="skill-chip"><input type="checkbox" name="skills" value="tackling" />Tackling &amp; Interceptions</label>
+                    <label class="skill-chip"><input type="checkbox" name="skills" value="reflexes" />Diving &amp; Shot-Stopping</label>
+                    <label class="skill-chip"><input type="checkbox" name="skills" value="crossing" />Speed &amp; Crossing</label>
+                    <label class="skill-chip"><input type="checkbox" name="skills" value="aerial" />Heading &amp; Aerial Duels</label>
+                    <label class="skill-chip"><input type="checkbox" name="skills" value="stamina" />Non-Stop Stamina</label>
+                  </div>
+                  <input type="text" id="quiz-custom-skills" class="quiz-input" placeholder="List any other skills you know (e.g., stepovers, nutmegs, free kicks, bicycle kick, long throws...)" />
+                </div>
+
+                <div class="quiz-q-block">
+                  <label class="quiz-q-label" for="quiz-play-like">
+                    <span class="quiz-q-num">11</span> Which professional football player would you like to play like?
+                  </label>
+                  <input type="text" id="quiz-play-like" class="quiz-input" placeholder="e.g., Haaland, Lamine Yamal, De Bruyne, Rodri, Van Dijk, Alisson..." />
+                </div>
+              </div>
+
+              <!-- ROUND 4: Match-Day Instincts -->
+              <div class="quiz-step-panel" data-quiz-step="4">
+                <div class="quiz-q-block">
+                  <span class="quiz-q-label"><span class="quiz-q-num">12</span> Would you rather score a goal or stop the other team from scoring?</span>
+                  <div class="option-grid option-grid--4">
+                    <label class="option-card">
+                      <input type="radio" name="goalOrStop" value="score" />
+                      <strong>Score a Goal!</strong>
+                      <span>Nothing beats hitting the net</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="goalOrStop" value="assist" />
+                      <strong>Create the Assist!</strong>
+                      <span>Set up the killer pass</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="goalOrStop" value="stop" />
+                      <strong>Stop the Attack!</strong>
+                      <span>Lock down their best players</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="goalOrStop" value="save" />
+                      <strong>Make a Huge Save!</strong>
+                      <span>Fly across goal to deny them</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="quiz-q-block">
+                  <span class="quiz-q-label"><span class="quiz-q-num">13</span> Do you feel happy when a teammate scores a goal from your pass?</span>
+                  <div class="option-grid">
+                    <label class="option-card">
+                      <input type="radio" name="assistJoy" value="love_assists" />
+                      <strong>Love It!</strong>
+                      <span>An assist feels just as awesome as scoring</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="assistJoy" value="team_first" />
+                      <strong>Yes, Team Wins!</strong>
+                      <span>Winning together is what matters most</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="assistJoy" value="prefer_scoring" />
+                      <strong>Happy, But...</strong>
+                      <span>I secretly want to be the one finishing!</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="quiz-q-block">
+                  <span class="quiz-q-label"><span class="quiz-q-num">14</span> Where do you naturally feel most energized during a game?</span>
+                  <div class="option-grid">
+                    <label class="option-card">
+                      <input type="radio" name="pitchZone" value="box" />
+                      <strong>Inside the Penalty Box</strong>
+                      <span>Waiting for the chance to strike</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="pitchZone" value="wings" />
+                      <strong>Down the Sidelines</strong>
+                      <span>Sprinting into open wide spaces</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="pitchZone" value="center" />
+                      <strong>Middle of the Pitch</strong>
+                      <span>Always asking for the ball &amp; dictating play</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="pitchZone" value="backline" />
+                      <strong>Our Defensive Line</strong>
+                      <span>Reading danger &amp; winning tackles</span>
+                    </label>
+                    <label class="option-card">
+                      <input type="radio" name="pitchZone" value="goalposts" />
+                      <strong>Between the Goalposts</strong>
+                      <span>Commanding the box &amp; stopping shots</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="quiz-error" id="quiz-error" role="alert"></div>
+
+              <div class="quiz-footer">
+                <button type="button" class="btn btn-outline" id="quiz-prev-btn">&larr; Back</button>
+                <button type="button" class="btn btn-quiz-next" id="quiz-next-btn">Next Round &rarr;</button>
+                <button type="submit" class="btn btn-quiz-submit" id="quiz-submit-btn" style="display:none;">Reveal My Position!</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Dynamic Scout Card Result -->
+          <div id="quiz-result" style="display:none;" aria-live="polite"></div>
+        </div>
+      </section>
 
       <!-- Three Linked Areas -->
       <section aria-labelledby="choose-area-heading">
@@ -211,5 +549,6 @@
   </nav>
 
   <script src="./js/app.js"></script>
+  <script src="./js/position-quiz.js"></script>
 </body>
 </html>
