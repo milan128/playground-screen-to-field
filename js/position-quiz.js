@@ -8,6 +8,7 @@
   'use strict';
 
   const STORAGE_KEY = 'playground_football_scout_v1';
+  const PHOTO_CACHE_KEY = 'playground_player_photos_v1';
 
   /* ------------------------------------------------------------------------
      Position Database (6 Distinct Roles + 6 World-Famous Players Each)
@@ -26,12 +27,12 @@
       trainingTip:
         'Practice first-touch finishing with both feet, quick runs behind defenders, and composed 1v1 finishes.',
       players: [
-        { name: 'Kylian Mbappé', country: 'France', badge: 'FR', style: 'Explosive pace & lethal 1v1 finishing' },
-        { name: 'Erling Haaland', country: 'Norway', badge: 'NO', style: 'Power, movement & pure box instincts' },
-        { name: 'Robert Lewandowski', country: 'Poland', badge: 'PL', style: 'Clinical positioning & two-footed strikes' },
-        { name: 'Harry Kane', country: 'England', badge: 'EN', style: 'Complete #9 finisher & smart link-up play' },
-        { name: 'Lautaro Martínez', country: 'Argentina', badge: 'AR', style: 'Relentless pressing & sharp penalty-box runs' },
-        { name: 'Cristiano Ronaldo', country: 'Portugal', badge: 'PT', style: 'Aerial leap, power shots & clutch goals' },
+        { name: 'Kylian Mbappé', country: 'France', badge: 'FR', wikiTitle: 'Kylian_Mbappé', style: 'Explosive pace & lethal 1v1 finishing' },
+        { name: 'Erling Haaland', country: 'Norway', badge: 'NO', wikiTitle: 'Erling_Haaland', style: 'Power, movement & pure box instincts' },
+        { name: 'Robert Lewandowski', country: 'Poland', badge: 'PL', wikiTitle: 'Robert_Lewandowski', style: 'Clinical positioning & two-footed strikes' },
+        { name: 'Harry Kane', country: 'England', badge: 'EN', wikiTitle: 'Harry_Kane', style: 'Complete #9 finisher & smart link-up play' },
+        { name: 'Lautaro Martínez', country: 'Argentina', badge: 'AR', wikiTitle: 'Lautaro_Martínez', style: 'Relentless pressing & sharp penalty-box runs' },
+        { name: 'Cristiano Ronaldo', country: 'Portugal', badge: 'PT', wikiTitle: 'Cristiano_Ronaldo', style: 'Aerial leap, power shots & clutch goals' },
       ],
     },
     winger: {
@@ -47,12 +48,12 @@
       trainingTip:
         'Sharpen your change of pace, close-control dribbling at speed, and weak-foot crosses or cut-ins.',
       players: [
-        { name: 'Vinícius Júnior', country: 'Brazil', badge: 'BR', style: 'Fearless 1v1 flair & blistering wing runs' },
-        { name: 'Bukayo Saka', country: 'England', badge: 'EN', style: 'Smart cut-ins, balance & clutch end product' },
-        { name: 'Lamine Yamal', country: 'Spain', badge: 'ES', style: 'Creative dribbling, vision & curled finishes' },
-        { name: 'Mohamed Salah', country: 'Egypt', badge: 'EG', style: 'Direct speed, sharp diagonals & goal instinct' },
-        { name: 'Lionel Messi', country: 'Argentina', badge: 'AR', style: 'Unmatched close control, vision & magic left foot' },
-        { name: 'Rafael Leão', country: 'Portugal', badge: 'PT', style: 'Long-stride acceleration & effortless 1v1 bursts' },
+        { name: 'Vinícius Júnior', country: 'Brazil', badge: 'BR', pos: 'LW', wikiTitle: 'Vinícius_Júnior', style: 'Fearless 1v1 flair & blistering wing runs' },
+        { name: 'Bukayo Saka', country: 'England', badge: 'EN', pos: 'RW', wikiTitle: 'Bukayo_Saka', style: 'Smart cut-ins, balance & clutch end product' },
+        { name: 'Lamine Yamal', country: 'Spain', badge: 'ES', pos: 'RW', wikiTitle: 'Lamine_Yamal', style: 'Creative dribbling, vision & curled finishes' },
+        { name: 'Mohamed Salah', country: 'Egypt', badge: 'EG', pos: 'RW', wikiTitle: 'Mohamed_Salah', style: 'Direct speed, sharp diagonals & goal instinct' },
+        { name: 'Lionel Messi', country: 'Argentina', badge: 'AR', pos: 'RW', wikiTitle: 'Lionel_Messi', style: 'Unmatched close control, vision & magic left foot' },
+        { name: 'Rafael Leão', country: 'Portugal', badge: 'PT', pos: 'LW', wikiTitle: 'Rafael_Leão', style: 'Long-stride acceleration & effortless 1v1 bursts' },
       ],
     },
     playmaker: {
@@ -68,12 +69,12 @@
       trainingTip:
         'Keep scanning the pitch before receiving the ball, work on quick turns under pressure, and master weighted through passes.',
       players: [
-        { name: 'Jude Bellingham', country: 'England', badge: 'EN', style: 'Dynamic driving runs & late box arrivals' },
-        { name: 'Kevin De Bruyne', country: 'Belgium', badge: 'BE', style: 'Pinpoint crossing & laser through balls' },
-        { name: 'Pedri', country: 'Spain', badge: 'ES', style: 'Silky press resistance & effortless tempo control' },
-        { name: 'Martin Ødegaard', country: 'Norway', badge: 'NO', style: 'Clever pockets of space & creative leadership' },
-        { name: 'Luka Modrić', country: 'Croatia', badge: 'HR', style: 'Outside-foot magic, poise & 360° vision' },
-        { name: 'Jamal Musiala', country: 'Germany', badge: 'DE', style: 'Tight-space gliding dribbles & quick combinations' },
+        { name: 'Jude Bellingham', country: 'England', badge: 'EN', wikiTitle: 'Jude_Bellingham', style: 'Dynamic driving runs & late box arrivals' },
+        { name: 'Kevin De Bruyne', country: 'Belgium', badge: 'BE', wikiTitle: 'Kevin_De_Bruyne', style: 'Pinpoint crossing & laser through balls' },
+        { name: 'Pedri', country: 'Spain', badge: 'ES', wikiTitle: 'Pedri', style: 'Silky press resistance & effortless tempo control' },
+        { name: 'Martin Ødegaard', country: 'Norway', badge: 'NO', wikiTitle: 'Martin_Ødegaard', style: 'Clever pockets of space & creative leadership' },
+        { name: 'Luka Modrić', country: 'Croatia', badge: 'HR', wikiTitle: 'Luka_Modrić', style: 'Outside-foot magic, poise & 360° vision' },
+        { name: 'Jamal Musiala', country: 'Germany', badge: 'DE', wikiTitle: 'Jamal_Musiala', style: 'Tight-space gliding dribbles & quick combinations' },
       ],
     },
     dm: {
@@ -89,12 +90,12 @@
       trainingTip:
         'Train your first-time passing angles, interception timing, and endurance so you own the center circle for 90 minutes.',
       players: [
-        { name: 'Rodri', country: 'Spain', badge: 'ES', style: 'Calm game control, interceptions & clutch strikes' },
-        { name: 'Declan Rice', country: 'England', badge: 'EN', style: 'Powerful ball-winning & surging box-to-box runs' },
-        { name: 'Federico Valverde', country: 'Uruguay', badge: 'UY', style: 'Relentless engine, speed & thunderous shots' },
-        { name: "N'Golo Kanté", country: 'France', badge: 'FR', style: 'Everywhere on the pitch with clean ball recoveries' },
-        { name: 'Aurélien Tchouaméni', country: 'France', badge: 'FR', style: 'Physical shield, aerial strength & crisp distribution' },
-        { name: 'Eduardo Camavinga', country: 'France', badge: 'FR', style: 'Press-breaking turns & fearless slide tackles' },
+        { name: 'Rodri', country: 'Spain', badge: 'ES', wikiTitle: 'Rodri_(footballer,_born_1996)', style: 'Calm game control, interceptions & clutch strikes' },
+        { name: 'Declan Rice', country: 'England', badge: 'EN', wikiTitle: 'Declan_Rice', style: 'Powerful ball-winning & surging box-to-box runs' },
+        { name: 'Federico Valverde', country: 'Uruguay', badge: 'UY', wikiTitle: 'Federico_Valverde', style: 'Relentless engine, speed & thunderous shots' },
+        { name: "N'Golo Kanté", country: 'France', badge: 'FR', wikiTitle: "N'Golo_Kanté", style: 'Everywhere on the pitch with clean ball recoveries' },
+        { name: 'Aurélien Tchouaméni', country: 'France', badge: 'FR', wikiTitle: 'Aurélien_Tchouaméni', style: 'Physical shield, aerial strength & crisp distribution' },
+        { name: 'Eduardo Camavinga', country: 'France', badge: 'FR', wikiTitle: 'Eduardo_Camavinga', style: 'Press-breaking turns & fearless slide tackles' },
       ],
     },
     defender: {
@@ -110,12 +111,12 @@
       trainingTip:
         'Focus on body positioning when jockeying attackers, communicating loudly with teammates, and calm passing out from the back.',
       players: [
-        { name: 'Virgil van Dijk', country: 'Netherlands', badge: 'NL', style: 'Commanding presence, aerial dominance & poise' },
-        { name: 'William Saliba', country: 'France', badge: 'FR', style: 'Recovery pace, timing & icy composure' },
-        { name: 'Achraf Hakimi', country: 'Morocco', badge: 'MA', style: 'Jet-speed overlapping runs & relentless wing play' },
-        { name: 'Rúben Dias', country: 'Portugal', badge: 'PT', style: 'Vocal organizer, brave blocks & rock-solid duels' },
-        { name: 'Joško Gvardiol', country: 'Croatia', badge: 'HR', style: 'Two-way versatility, strength & ball-carrying' },
-        { name: 'Trent Alexander-Arnold', country: 'England', badge: 'EN', style: 'Quarterback passing range from the back line' },
+        { name: 'Virgil van Dijk', country: 'Netherlands', badge: 'NL', pos: 'CB', wikiTitle: 'Virgil_van_Dijk', style: 'Commanding presence, aerial dominance & poise' },
+        { name: 'William Saliba', country: 'France', badge: 'FR', pos: 'CB', wikiTitle: 'William_Saliba', style: 'Recovery pace, timing & icy composure' },
+        { name: 'Achraf Hakimi', country: 'Morocco', badge: 'MA', pos: 'RB', wikiTitle: 'Achraf_Hakimi', style: 'Jet-speed overlapping runs & relentless wing play' },
+        { name: 'Rúben Dias', country: 'Portugal', badge: 'PT', pos: 'CB', wikiTitle: 'Rúben_Dias', style: 'Vocal organizer, brave blocks & rock-solid duels' },
+        { name: 'Joško Gvardiol', country: 'Croatia', badge: 'HR', pos: 'LB', wikiTitle: 'Joško_Gvardiol', style: 'Two-way versatility, strength & ball-carrying' },
+        { name: 'Trent Alexander-Arnold', country: 'England', badge: 'EN', pos: 'RB', wikiTitle: 'Trent_Alexander-Arnold', style: 'Quarterback passing range from the back line' },
       ],
     },
     goalkeeper: {
@@ -131,12 +132,12 @@
       trainingTip:
         'Drill quick footwork, reaction saves, confident catching under high balls, and accurate throws or passes to start counters.',
       players: [
-        { name: 'Thibaut Courtois', country: 'Belgium', badge: 'BE', style: 'Towering reach & clutch 1v1 shot-stopping' },
-        { name: 'Alisson Becker', country: 'Brazil', badge: 'BR', style: 'Sweeper-keeper calm, reflexes & crisp distribution' },
-        { name: 'Emiliano Martínez', country: 'Argentina', badge: 'AR', style: 'Big-moment penalty hero & commanding box presence' },
-        { name: 'Gianluigi Donnarumma', country: 'Italy', badge: 'IT', style: 'Cat-like reflexes & massive frame across goal' },
-        { name: 'Manuel Neuer', country: 'Germany', badge: 'DE', style: 'Revolutionary sweeper-keeper & fearless positioning' },
-        { name: 'Marc-André ter Stegen', country: 'Germany', badge: 'DE', style: 'Razor-sharp footwork & pinpoint passing from goal' },
+        { name: 'Thibaut Courtois', country: 'Belgium', badge: 'BE', wikiTitle: 'Thibaut_Courtois', style: 'Towering reach & clutch 1v1 shot-stopping' },
+        { name: 'Alisson Becker', country: 'Brazil', badge: 'BR', wikiTitle: 'Alisson_Becker', style: 'Sweeper-keeper calm, reflexes & crisp distribution' },
+        { name: 'Emiliano Martínez', country: 'Argentina', badge: 'AR', wikiTitle: 'Emiliano_Martínez', style: 'Big-moment penalty hero & commanding box presence' },
+        { name: 'Gianluigi Donnarumma', country: 'Italy', badge: 'IT', wikiTitle: 'Gianluigi_Donnarumma', style: 'Cat-like reflexes & massive frame across goal' },
+        { name: 'Manuel Neuer', country: 'Germany', badge: 'DE', wikiTitle: 'Manuel_Neuer', style: 'Revolutionary sweeper-keeper & fearless positioning' },
+        { name: 'Marc-André ter Stegen', country: 'Germany', badge: 'DE', wikiTitle: 'Marc-André_ter_Stegen', style: 'Razor-sharp footwork & pinpoint passing from goal' },
       ],
     },
   };
@@ -589,30 +590,37 @@
     // Foot / speed role specialty flavor
     let roleFlavor = POSITIONS[primaryId].name;
     let pitchCoords = { ...POSITIONS[primaryId].pitchCoords };
+    let pitchBadge = POSITIONS[primaryId].code.split(' ')[0];
 
     if (primaryId === 'winger') {
       if (data.preferredFoot === 'left') {
         roleFlavor = 'Right Winger (Cut-Inside Left Foot)';
         pitchCoords = { x: 220, y: 132 };
+        pitchBadge = 'RW';
       } else if (data.preferredFoot === 'right') {
         roleFlavor = 'Left Winger (Inverted Right Foot)';
         pitchCoords = { x: 220, y: 28 };
+        pitchBadge = 'LW';
       } else {
         roleFlavor = 'Two-Footed Winger (LW / RW)';
         pitchCoords = { x: 224, y: 28 };
+        pitchBadge = 'W';
       }
     } else if (primaryId === 'defender') {
       if (data.speed === 'lightning' || data.speed === 'quick' || data.skills.includes('crossing')) {
         if (data.preferredFoot === 'left') {
           roleFlavor = 'Attacking Left-Back (LB)';
           pitchCoords = { x: 96, y: 28 };
+          pitchBadge = 'LB';
         } else {
           roleFlavor = 'Attacking Right-Back / Wing-Back (RB)';
           pitchCoords = { x: 96, y: 132 };
+          pitchBadge = 'RB';
         }
       } else {
         roleFlavor = 'Commanding Center-Back (CB)';
         pitchCoords = { x: 82, y: 80 };
+        pitchBadge = 'CB';
       }
     }
 
@@ -621,6 +629,7 @@
       secondary: POSITIONS[secondaryId],
       roleFlavor,
       pitchCoords,
+      pitchBadge,
       matchPct,
     };
   }
@@ -732,10 +741,94 @@
         <circle cx="${p.x}" cy="${p.y}" r="22" fill="${accent}" opacity="0.28" class="pitch-pulse" />
         <circle cx="${p.x}" cy="${p.y}" r="13" fill="${accent}" stroke="#FFFFFF" stroke-width="3" />
         <text x="${p.x}" y="${p.y + 3.5}" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">
-          ${escapeHtml(rec.primary.code.split(' ')[0])}
+          ${escapeHtml(rec.pitchBadge || rec.primary.code.split(' ')[0])}
         </text>
       </svg>
     `;
+  }
+
+  /* ------------------------------------------------------------------------
+     Player Portrait Fetching & Caching (Wikipedia REST Summary API)
+     ------------------------------------------------------------------------ */
+  function getPlayerInitials(name) {
+    const parts = String(name || '')
+      .trim()
+      .split(/\s+/)
+      .filter(Boolean);
+    if (!parts.length) return 'FP';
+    if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+    return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+  }
+
+  function readPhotoCache() {
+    try {
+      const raw = localStorage.getItem(PHOTO_CACHE_KEY);
+      return raw ? JSON.parse(raw) : {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function writePhotoCache(cache) {
+    try {
+      localStorage.setItem(PHOTO_CACHE_KEY, JSON.stringify(cache));
+    } catch (_) {
+      // Ignore storage quota or private-mode errors
+    }
+  }
+
+  function applyPhotoToCard(imgEl, url) {
+    if (!imgEl || !url) return;
+    const mediaEl = imgEl.closest('.pro-player-media');
+
+    imgEl.onload = () => {
+      imgEl.classList.add('is-loaded');
+      mediaEl?.classList.add('has-photo');
+      mediaEl?.classList.remove('is-loading');
+    };
+
+    imgEl.onerror = () => {
+      imgEl.classList.remove('is-loaded');
+      mediaEl?.classList.remove('has-photo', 'is-loading');
+    };
+
+    imgEl.src = url;
+  }
+
+  function hydratePlayerPhotos(players) {
+    const cache = readPhotoCache();
+
+    players.forEach((player, idx) => {
+      const imgEl = resultContainer.querySelector(`[data-player-photo="${idx}"]`);
+      const mediaEl = imgEl?.closest('.pro-player-media');
+      if (!imgEl || !player.wikiTitle) return;
+
+      const cachedUrl = cache[player.wikiTitle];
+      if (cachedUrl) {
+        applyPhotoToCard(imgEl, cachedUrl);
+        return;
+      }
+
+      mediaEl?.classList.add('is-loading');
+      const endpoint = `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(player.wikiTitle)}`;
+
+      fetch(endpoint, { headers: { Accept: 'application/json' } })
+        .then((res) => (res.ok ? res.json() : null))
+        .then((payload) => {
+          const thumbUrl = payload?.thumbnail?.source || payload?.originalimage?.source || '';
+          if (thumbUrl) {
+            const latestCache = readPhotoCache();
+            latestCache[player.wikiTitle] = thumbUrl;
+            writePhotoCache(latestCache);
+            applyPhotoToCard(imgEl, thumbUrl);
+          } else {
+            mediaEl?.classList.remove('is-loading');
+          }
+        })
+        .catch(() => {
+          mediaEl?.classList.remove('is-loading');
+        });
+    });
   }
 
   /* ------------------------------------------------------------------------
@@ -761,17 +854,33 @@
         : []),
     ];
 
+    const posCodeShort = rec.primary.code.split(' ')[0];
+
     const playersHtml = rec.primary.players
       .map(
-        (player) => `
-          <div class="pro-player-card">
-            <div class="pro-player-top">
-              <span class="pro-country-pill">${escapeHtml(player.badge)}</span>
-              <span class="pro-country-name">${escapeHtml(player.country)}</span>
+        (player, idx) => `
+          <article class="pro-player-card">
+            <div class="pro-player-media">
+              <div class="pro-player-avatar" aria-hidden="true">${escapeHtml(getPlayerInitials(player.name))}</div>
+              <img
+                class="pro-player-photo"
+                data-player-photo="${idx}"
+                alt="Portrait of ${escapeHtml(player.name)}"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+              <span class="pro-media-badge pro-media-badge--country">${escapeHtml(player.badge)}</span>
+              <span class="pro-media-badge pro-media-badge--pos">${escapeHtml(player.pos || posCodeShort)}</span>
             </div>
-            <h4>${escapeHtml(player.name)}</h4>
-            <p>${escapeHtml(player.style)}</p>
-          </div>
+            <div class="pro-player-body">
+              <div class="pro-player-top">
+                <span class="pro-country-name">${escapeHtml(player.country)}</span>
+              </div>
+              <h4>${escapeHtml(player.name)}</h4>
+              <p>${escapeHtml(player.style)}</p>
+            </div>
+          </article>
         `
       )
       .join('');
@@ -847,6 +956,8 @@
 
     formWrapper.style.display = 'none';
     resultContainer.style.display = 'block';
+
+    hydratePlayerPhotos(rec.primary.players);
 
     const retakeBtn = document.getElementById('quiz-retake-btn');
     retakeBtn?.addEventListener('click', () => {
