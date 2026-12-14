@@ -217,3 +217,145 @@
     });
   }
 })();
+
+
+/* ==========================================================================
+   5. Football Hubs Interactivity (Rules, Techniques, Global Happenings)
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  /* 5a. Shared Category Filter Tabs for Rules, Techniques & Happenings */
+  const hubFilterGroups = document.querySelectorAll('[data-hub-filters]');
+  hubFilterGroups.forEach((group) => {
+    const targetSelector = group.dataset.hubFilters;
+    const tabs = group.querySelectorAll('[data-hub-filter]');
+    const items = document.querySelectorAll(targetSelector);
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const category = tab.dataset.hubFilter;
+        tabs.forEach((t) => t.classList.remove('is-active'));
+        tab.classList.add('is-active');
+
+        items.forEach((item) => {
+          const itemCat = item.dataset.category || '';
+          const matches = category === 'all' || itemCat === category;
+          item.style.display = matches ? 'flex' : 'none';
+        });
+      });
+    });
+  });
+
+  /* 5b. Rules of Football: "You Make the Call!" Mini Referee Quiz */
+  const refCards = document.querySelectorAll('[data-ref-scenario]');
+  const refScoreEl = document.getElementById('ref-quiz-score');
+  const refResetBtn = document.getElementById('ref-quiz-reset');
+
+  if (refCards.length) {
+    let correctCount = 0;
+
+    function updateScore() {
+      if (refScoreEl) refScoreEl.textContent = `${correctCount} / ${refCards.length}`;
+    }
+
+    refCards.forEach((card) => {
+      const buttons = card.querySelectorAll('[data-ref-choice]');
+      const feedback = card.querySelector('.ref-feedback');
+      const correctChoice = card.dataset.correct;
+      const explanation = card.dataset.explanation || '';
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (card.dataset.answered === 'true') return;
+          card.dataset.answered = 'true';
+
+          const picked = btn.dataset.refChoice;
+          const isRight = picked === correctChoice;
+
+          if (isRight) {
+            btn.classList.add('is-correct');
+            correctCount += 1;
+          } else {
+            btn.classList.add('is-wrong');
+            buttons.forEach((other) => {
+              if (other.dataset.refChoice === correctChoice) {
+                other.classList.add('is-correct');
+              }
+            });
+          }
+
+          if (feedback) {
+            feedback.textContent = (isRight ? 'Spot on, Ref! ' : 'Good try! ') + explanation;
+            feedback.classList.add('is-visible', isRight ? 'is-correct' : 'is-wrong');
+          }
+
+          updateScore();
+        });
+      });
+    });
+
+    refResetBtn?.addEventListener('click', () => {
+      correctCount = 0;
+      refCards.forEach((card) => {
+        delete card.dataset.answered;
+        card.querySelectorAll('[data-ref-choice]').forEach((b) => {
+          b.classList.remove('is-correct', 'is-wrong');
+        });
+        const fb = card.querySelector('.ref-feedback');
+        if (fb) {
+          fb.textContent = '';
+          fb.classList.remove('is-visible', 'is-correct', 'is-wrong');
+        }
+      });
+      updateScore();
+    });
+
+    updateScore();
+  }
+
+  /* 5c. World-Class Techniques: "My Field Practice Plan" Toggle + Persistence */
+  const PRACTICE_KEY = 'playground_practice_plan_v1';
+  const planButtons = document.querySelectorAll('[data-practice-id]');
+  const planCountEl = document.getElementById('practice-plan-count');
+
+  if (planButtons.length) {
+    let savedPlan = [];
+    try {
+      const raw = localStorage.getItem(PRACTICE_KEY);
+      savedPlan = raw ? JSON.parse(raw) : [];
+      if (!Array.isArray(savedPlan)) savedPlan = [];
+    } catch (_) {
+      savedPlan = [];
+    }
+
+    function syncPracticeUI() {
+      planButtons.forEach((btn) => {
+        const id = btn.dataset.practiceId;
+        const card = btn.closest('.activity-card');
+        const active = savedPlan.includes(id);
+        card?.classList.toggle('is-joined', active);
+        btn.textContent = active ? 'In My Plan ✓' : '+ Add to Plan';
+      });
+      if (planCountEl) planCountEl.textContent = String(savedPlan.length);
+    }
+
+    planButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.practiceId;
+        if (!id) return;
+        if (savedPlan.includes(id)) {
+          savedPlan = savedPlan.filter((item) => item !== id);
+        } else {
+          savedPlan.push(id);
+        }
+        try {
+          localStorage.setItem(PRACTICE_KEY, JSON.stringify(savedPlan));
+        } catch (_) {}
+        syncPracticeUI();
+      });
+    });
+
+    syncPracticeUI();
+  }
+})();

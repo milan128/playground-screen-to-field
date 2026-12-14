@@ -949,7 +949,7 @@
 
         <div class="scout-actions">
           <button type="button" class="btn btn-outline" id="quiz-retake-btn">Retake Questionnaire</button>
-          <a href="./students.html" class="btn btn-scout-cta">Take It to the Field in Students Area &rarr;</a>
+          <a href="./techniques.html" class="btn btn-scout-cta">Master World-Class Techniques &rarr;</a>
         </div>
       </div>
     `;
