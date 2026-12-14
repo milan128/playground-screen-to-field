@@ -961,6 +961,8 @@ body[data-page="institutions"] {
   color: var(--role-primary);
   font-weight: 700;
   font-size: 0.83rem;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: all 0.16s ease;
 }
 
@@ -2213,5 +2215,268 @@ body[data-page="institutions"] {
   .scout-actions {
     flex-direction: column;
     align-items: stretch;
+  }
+}
+
+
+/* ==========================================================================
+   Football Hubs: Rules of Football, World-Class Techniques, Global Happenings
+   ========================================================================== */
+
+body[data-page="rules"] {
+  --role-primary: var(--student-primary);
+  --role-secondary: var(--student-secondary);
+  --role-soft: var(--student-soft);
+  --role-gradient: linear-gradient(135deg, #FF595E 0%, #FF8C42 55%, #FFCA3A 100%);
+}
+
+body[data-page="techniques"] {
+  --role-primary: var(--parent-primary);
+  --role-secondary: var(--parent-secondary);
+  --role-soft: var(--parent-soft);
+  --role-gradient: linear-gradient(135deg, #179E68 0%, #00A896 60%, #1982C4 100%);
+}
+
+body[data-page="happenings"] {
+  --role-primary: var(--institution-primary);
+  --role-secondary: var(--institution-secondary);
+  --role-soft: var(--institution-soft);
+  --role-gradient: linear-gradient(135deg, #3B5BDB 0%, #7209B7 65%, #E6399B 100%);
+}
+
+.nav-pill.is-active[data-role="rules"] {
+  background: var(--student-soft);
+  color: var(--student-primary);
+}
+
+.nav-pill.is-active[data-role="techniques"] {
+  background: var(--parent-soft);
+  color: var(--parent-primary);
+}
+
+.nav-pill.is-active[data-role="happenings"] {
+  background: var(--institution-soft);
+  color: var(--institution-primary);
+}
+
+.nav-dot--rules { background: var(--student-primary); }
+.nav-dot--techniques { background: var(--parent-primary); }
+.nav-dot--happenings { background: var(--institution-primary); }
+
+.mobile-tab.is-active[data-tab="rules"] { color: var(--student-primary); }
+.mobile-tab.is-active[data-tab="techniques"] { color: var(--parent-primary); }
+.mobile-tab.is-active[data-tab="happenings"] { color: var(--institution-primary); }
+
+/* Rules of Football — "You Make the Call!" Mini Referee Quiz */
+.ref-quiz-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ref-scenario-card {
+  background: var(--bg-canvas);
+  border: 1.5px solid var(--border-soft);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ref-scenario-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  margin: 0;
+  color: var(--ink-primary);
+}
+
+.ref-scenario-card p {
+  margin: 0;
+  font-size: 0.91rem;
+  color: var(--ink-secondary);
+}
+
+.ref-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ref-option-btn {
+  padding: 8px 13px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink-primary);
+  font-size: 0.84rem;
+  font-weight: 700;
+  transition: all 0.16s ease;
+}
+
+.ref-option-btn:hover {
+  border-color: var(--role-primary);
+  background: var(--role-soft);
+}
+
+.ref-option-btn.is-correct {
+  background: #ECFDF3;
+  border-color: #179E68;
+  color: #14532D;
+}
+
+.ref-option-btn.is-wrong {
+  background: #FFF1F0;
+  border-color: #FF595E;
+  color: #991B1B;
+}
+
+.ref-feedback {
+  display: none;
+  padding: 10px 13px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.ref-feedback.is-visible {
+  display: block;
+}
+
+.ref-feedback.is-correct {
+  background: #ECFDF3;
+  color: #14532D;
+  border: 1px solid rgba(23, 158, 104, 0.28);
+}
+
+.ref-feedback.is-wrong {
+  background: #FFF1F0;
+  color: #991B1B;
+  border: 1px solid rgba(255, 89, 94, 0.3);
+}
+
+/* World-Class Techniques — Difficulty Badges, Masters & Field Drill */
+.diff-pill {
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.diff-pill--starter {
+  background: #ECFDF3;
+  color: #15803D;
+}
+
+.diff-pill--intermediate {
+  background: #FEF9C3;
+  color: #854D0E;
+}
+
+.diff-pill--pro {
+  background: #F3E8FF;
+  color: #6B21A8;
+}
+
+.technique-masters {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  background: var(--surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 7px 10px;
+}
+
+.technique-masters span {
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.technique-drill {
+  font-size: 0.82rem;
+  color: var(--ink-secondary);
+  background: color-mix(in srgb, var(--role-primary) 7%, #FFFFFF);
+  border-radius: 10px;
+  padding: 8px 10px;
+  line-height: 1.45;
+}
+
+/* Global Football Happenings — Honors Board & Event Takeaways */
+.honors-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.honor-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border-soft);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.honor-kicker {
+  font-size: 0.73rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--role-primary);
+}
+
+.honor-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  margin: 0;
+  color: var(--ink-primary);
+}
+
+.honor-card p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--ink-secondary);
+}
+
+.event-score-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 10px;
+  background: var(--role-soft);
+  color: var(--role-primary);
+  font-size: 0.8rem;
+  font-weight: 800;
+  align-self: flex-start;
+}
+
+.event-takeaway {
+  font-size: 0.82rem;
+  color: var(--ink-primary);
+  background: var(--surface);
+  border-left: 3px solid var(--role-primary);
+  padding: 7px 10px;
+  border-radius: 0 10px 10px 0;
+  line-height: 1.45;
+}
+
+@media (max-width: 960px) {
+  .honors-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ref-quiz-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .honors-grid {
+    grid-template-columns: 1fr;
   }
 }
