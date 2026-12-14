@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FF595E" />
+  <meta name="description" content="Rules of Football — Playground: From Screen to Field. Official Laws of the Game explained simply plus an interactive referee quiz." />
+  <title>Rules of Football — Playground: From Screen to Field</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body data-page="rules">
+  <!-- Top Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" aria-label="Playground home">
+        <span class="brand-lockup brand-lockup--nav">
+          <span class="brand-wordmark" aria-hidden="true">
+            <span class="l1">P</span><span class="l2">l</span><span class="l3">a</span><span class="l4">y</span><span class="l5">g</span><span class="l6">r</span><span class="l7">o</span><span class="l8">u</span><span class="l9">n</span><span class="l10">d</span>
+          </span>
+          <svg class="brand-underline" viewBox="0 0 220 10" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="nav-grad-r" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FF595E" />
+                <stop offset="35%" stop-color="#F5B700" />
+                <stop offset="70%" stop-color="#2EB85C" />
+                <stop offset="100%" stop-color="#7209B7" />
+              </linearGradient>
+            </defs>
+            <path d="M 3 5 Q 65 1, 112 5 T 217 4" stroke="url(#nav-grad-r)" stroke-width="4.2" stroke-linecap="round" />
+          </svg>
+          <span class="brand-tagline">from screen to field</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Hub navigation">
+        <a href="./rules.html" class="nav-pill is-active" data-role="rules"><span class="nav-dot nav-dot--rules"></span>Rules of Football</a>
+        <a href="./techniques.html" class="nav-pill" data-role="techniques"><span class="nav-dot nav-dot--techniques"></span>World-Class Techniques</a>
+        <a href="./happenings.html" class="nav-pill" data-role="happenings"><span class="nav-dot nav-dot--happenings"></span>Global Happenings</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="subpage-main">
+    <div class="container">
+      <a href="./index.html" class="back-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <path d="m12 19-7-7 7-7"></path>
+        </svg>
+        Back to Main Screen
+      </a>
+
+      <!-- Rules Hero -->
+      <section class="role-hero">
+        <div>
+          <span class="role-badge">Know the Game</span>
+          <h1>Rules of Football, explained simply.</h1>
+          <p>
+            Every great player starts by mastering the official Laws of the Game. Learn offside, fouls, cards, restarts, and goalkeeper rules—then test your instincts in our interactive Referee Challenge.
+          </p>
+          <div class="hero-actions">
+            <a href="#laws-explorer" class="btn btn-primary">Explore the Laws</a>
+            <a href="#referee-quiz" class="btn btn-secondary">You Make the Call! Quiz</a>
+          </div>
+        </div>
+
+        <aside class="hero-stat-panel" aria-label="Match quick facts">
+          <p class="stat-panel-title">
+            Official Match Basics
+            <span>IFAB / FIFA</span>
+          </p>
+          <div class="stat-grid">
+            <div class="stat-box">
+              <div class="stat-value">11 v 11</div>
+              <div class="stat-label">Players Per Side</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">90 Min</div>
+              <div class="stat-label">Two 45-Min Halves</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">17 Laws</div>
+              <div class="stat-label">Official Rulebook</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value" id="ref-quiz-score">0 / 4</div>
+              <div class="stat-label">Your Ref Quiz Score</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Interactive Laws Explorer -->
+      <section class="section-block" id="laws-explorer">
+        <div class="section-header">
+          <div>
+            <h2>Core Laws of the Game</h2>
+            <p>Filter by category to review the essential rules every player needs on the pitch.</p>
+          </div>
+        </div>
+
+        <div class="preview-panel">
+          <div class="filter-tabs" role="tablist" aria-label="Filter football rules" data-hub-filters="[data-rule-item]">
+            <button type="button" class="filter-tab is-active" data-hub-filter="all">All Laws</button>
+            <button type="button" class="filter-tab" data-hub-filter="basics">Match Basics</button>
+            <button type="button" class="filter-tab" data-hub-filter="offside">Offside &amp; Scoring</button>
+            <button type="button" class="filter-tab" data-hub-filter="fouls">Fouls &amp; Cards</button>
+            <button type="button" class="filter-tab" data-hub-filter="restarts">Restarts &amp; Set Pieces</button>
+          </div>
+
+          <div class="preview-cards">
+            <article class="activity-card" data-rule-item data-category="basics">
+              <div class="activity-meta">
+                <span class="activity-pill">Law 3 &amp; 7</span>
+                <span class="activity-time">Match Basics</span>
+              </div>
+              <h3>Teams, Time &amp; Substitutions</h3>
+              <p>Each side fields 11 players (10 outfield + 1 goalkeeper) over two 45-minute halves with a 15-minute halftime break and up to 5 substitutions in standard competitions.</p>
+              <div class="activity-footer">
+                <span>Stopped time added at end of each half</span>
+              </div>
+            </article>
+
+            <article class="activity-card" data-rule-item data-category="offside">
+              <div class="activity-meta">
+                <span class="activity-pill">Law 10</span>
+                <span class="activity-time">Scoring</span>
+              </div>
+              <h3>How a Goal Counts</h3>
+              <p>The entire ball must completely cross the goal line between the posts and under the crossbar, provided no attacking offense occurred in the buildup.</p>
+              <div class="activity-footer">
+                <span>Goal-line technology checks tight calls</span>
+              </div>
+            </article>
+
+            <article class="activity-card" data-rule-item data-category="offside">
+              <div class="activity-meta">
+                <span class="activity-pill">Law 11</span>
+                <span class="activity-time">Offside</span>
+              </div>
+              <h3>The Offside Rule Made Simple</h3>
+              <p>You are offside if any goal-scoring body part (head, torso, or feet—not arms) is nearer the opponent's goal line than both the ball and the second-last opponent when your teammate plays the pass.</p>
+              <div class="activity-footer">
+                <span>No offside on throw-ins, corners, or goal kicks</span>
+              </div>
+            </article>
+
+            <article class="activity-card" data-rule-item data-category="fouls">
+              <div class="activity-meta">
+                <span class="activity-pill">Law 12</span>
+                <span class="activity-time">Fouls</span>
+              </div>
+              <h3>Direct Fouls &amp; Handball</h3>
+              <p>Tripping, pushing, holding, charging carelessly, or deliberately touching the ball with your hand/arm (or making your body unnaturally bigger) awards a direct free kick—or a penalty inside the box.</p>
+              <div class="activity-footer">
+                <span>Goalkeepers may use hands only inside their own box</span>
+              </div>
+            </article>
+
+            <article class="activity-card" data-rule-item data-category="fouls">
+              <div class="activity-meta">
+                <span class="activity-pill">Law 12</span>
+                <span class="activity-time">Discipline</span>
+              </div>
+              <h3>Yellow Cards &amp; Red Cards</h3>
+              <p>A yellow card is a formal warning for reckless fouls, tactical shirt-pulls, dissent, or time-wasting. Two yellows—or one straight red for serious foul play or denying a clear goal—means you leave the pitch.</p>
+              <div class="activity-footer">
+                <span>Sent-off players cannot be replaced</span>
+              </div>
+            </article>
+
+            <article class="activity-card" data-rule-item data-category="fouls">
+              <div class="activity-meta">
+                <span class="activity-pill">Law 12</span>
+                <span class="activity-time">Goalkeeper</span>
+              </div>
+              <h3>The Back-Pass Rule</h3>
+              <p>A goalkeeper cannot pick up the ball with their hands if a teammate deliberately kicks it back to them with their feet or throws it directly from a throw-in. Heading or chesting it back is allowed!</p>
+              <div class="activity-footer">
+                <span>Penalty: Indirect free kick inside the box</span>
+              </div>
+            </article>
+
+            <article class="activity-card" data-rule-item data-category="restarts">
+              <div class="activity-meta">
+                <span class="activity-pill">Law 13 &amp; 14</span>
+                <span class="activity-time">Set Pieces</span>
+              </div>
+              <h3>Free Kicks &amp; Penalty Kicks</h3>
+              <p>Direct free kicks can be scored straight into goal; indirect free kicks must touch another player first. Defenders must stand at least 9.15 m (10 yards) away. Penalties are struck from the 11 m spot.</p>
+              <div class="activity-footer">
+                <span>Keep at least 1 foot on the goal line for PK saves</span>
+              </div>
+            </article>
+
+            <article class="activity-card" data-rule-item data-category="restarts">
+              <div class="activity-meta">
+                <span class="activity-pill">Law 15–17</span>
+                <span class="activity-time">Restarts</span>
+              </div>
+              <h3>Throw-Ins, Goal Kicks &amp; Corners</h3>
+              <p>Ball out over the sideline = throw-in (both feet down, ball overhead with both hands). Out over the end line off an attacker = goal kick. Out off a defender = corner kick from the corner arc.</p>
+              <div class="activity-footer">
+                <span>Keep both heels/feet planted on throw-ins</span>
+              </div>
+            </article>
+
+            <article class="activity-card" data-rule-item data-category="basics">
+              <div class="activity-meta">
+                <span class="activity-pill">Law 5</span>
+                <span class="activity-time">Officiating</span>
+              </div>
+              <h3>Advantage Play &amp; VAR</h3>
+              <p>When a fouled team still has a great attacking chance, the referee waves "Play on!" (advantage). VAR reviews four match-changing calls: goals, penalties, straight red cards, and mistaken identity.</p>
+              <div class="activity-footer">
+                <span>Referee's final whistle controls the match</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Mini Referee Quiz -->
+      <section class="section-block" id="referee-quiz">
+        <div class="section-header">
+          <div>
+            <h2>&ldquo;You Make the Call!&rdquo; Mini Referee Quiz</h2>
+            <p>Test your rulebook IQ on 4 tricky match situations. Pick your ruling for instant feedback.</p>
+          </div>
+          <button type="button" class="btn btn-outline" id="ref-quiz-reset">Reset Quiz</button>
+        </div>
+
+        <div class="preview-panel">
+          <div class="ref-quiz-grid">
+            <article
+              class="ref-scenario-card"
+              data-ref-scenario
+              data-correct="goal"
+              data-explanation="You cannot be offside directly from a throw-in, corner kick, or goal kick (Law 11). The goal stands!"
+            >
+              <h3>1. Throw-In Behind the Defense</h3>
+              <p>Your striker stands behind every defender, receives a long throw-in directly from a teammate, and smashes it into the net. What is the call?</p>
+              <div class="ref-options">
+                <button type="button" class="ref-option-btn" data-ref-choice="offside">Offside — No Goal</button>
+                <button type="button" class="ref-option-btn" data-ref-choice="goal">Goal Stands!</button>
+                <button type="button" class="ref-option-btn" data-ref-choice="retake">Retake Throw-In</button>
+              </div>
+              <div class="ref-feedback" aria-live="polite"></div>
+            </article>
+
+            <article
+              class="ref-scenario-card"
+              data-ref-scenario
+              data-correct="indirect"
+              data-explanation="Deliberately kicking the ball back to your own goalkeeper for them to pick up violates the back-pass law (Law 12), resulting in an indirect free kick where they touched it."
+            >
+              <h3>2. Pass Back to the Goalkeeper</h3>
+              <p>Under heavy pressure, a center-back intentionally passes the ball with their right foot back to their goalkeeper, who picks it up with both hands.</p>
+              <div class="ref-options">
+                <button type="button" class="ref-option-btn" data-ref-choice="play_on">Play On</button>
+                <button type="button" class="ref-option-btn" data-ref-choice="penalty">Penalty Kick</button>
+                <button type="button" class="ref-option-btn" data-ref-choice="indirect">Indirect Free Kick</button>
+              </div>
+              <div class="ref-feedback" aria-live="polite"></div>
+            </article>
+
+            <article
+              class="ref-scenario-card"
+              data-ref-scenario
+              data-correct="advantage"
+              data-explanation="Under Law 5, the referee allows play to continue when the fouled team benefits from an immediate promising attack—and can still caution the defender at the next stoppage."
+            >
+              <h3>3. Clipped Midfield, Striker Clean Through</h3>
+              <p>A midfielder is tripped right after threading a perfect through ball that puts their teammate 1-on-1 with the goalkeeper. What should the referee do?</p>
+              <div class="ref-options">
+                <button type="button" class="ref-option-btn" data-ref-choice="stop">Blow Whistle Immediately</button>
+                <button type="button" class="ref-option-btn" data-ref-choice="advantage">Play Advantage!</button>
+                <button type="button" class="ref-option-btn" data-ref-choice="drop_ball">Drop Ball</button>
+              </div>
+              <div class="ref-feedback" aria-live="polite"></div>
+            </article>
+
+            <article
+              class="ref-scenario-card"
+              data-ref-scenario
+              data-correct="goal_valid"
+              data-explanation="Under Law 17, a goal may be scored directly from a corner kick against the opposing team—famous as an 'Olimpico' goal!"
+            >
+              <h3>4. Curled Straight In From a Corner</h3>
+              <p>A winger whips an in-swinging corner kick that curves over the goalkeeper and lands straight inside the far post without touching anyone else.</p>
+              <div class="ref-options">
+                <button type="button" class="ref-option-btn" data-ref-choice="goal_valid">Goal Counts!</button>
+                <button type="button" class="ref-option-btn" data-ref-choice="goal_kick">Goal Kick (Must Touch Someone)</button>
+                <button type="button" class="ref-option-btn" data-ref-choice="retake">Retake Corner</button>
+              </div>
+              <div class="ref-feedback" aria-live="polite"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom CTA -->
+      <section class="cta-banner">
+        <div>
+          <h2>Know the rules? Time to master the skills.</h2>
+          <p>Explore 12 world-class techniques used by football's biggest stars and build your own field practice plan.</p>
+        </div>
+        <a href="./techniques.html" class="btn btn-white">Go to World-Class Techniques &rarr;</a>
+      </section>
+
+      <!-- Switch Hubs -->
+      <div class="other-portals">
+        <span>Keep exploring Playground:</span>
+        <div class="other-portals-links">
+          <a href="./techniques.html" class="btn btn-outline">World-Class Techniques</a>
+          <a href="./happenings.html" class="btn btn-outline">Global Football Happenings</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Playground: From Screen to Field &bull; Rules of Football</div>
+  </footer>
+
+  <!-- Mobile Bottom Nav -->
+  <nav class="mobile-tabbar" aria-label="Mobile navigation">
+    <a href="./index.html" class="mobile-tab" data-tab="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      Home
+    </a>
+    <a href="./rules.html" class="mobile-tab is-active" data-tab="rules">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      Rules
+    </a>
+    <a href="./techniques.html" class="mobile-tab" data-tab="techniques">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      Skills
+    </a>
+    <a href="./happenings.html" class="mobile-tab" data-tab="happenings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      Global
+    </a>
+  </nav>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

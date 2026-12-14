@@ -1,15 +1,16 @@
 # Playground: From Screen to Field
 
-A lightweight, responsive, mobile-ready web application designed to get kids off screens and into real-world sports, play, and outdoor activities.
+A lightweight, responsive, mobile-ready football web application designed to get players off screens and onto real-world pitches.
 
 ## Structure
 
-- `index.html` — Main landing screen with the colorful underlined **Playground — from screen to field** logo and three linked areas (**Students**, **Parents**, **Institutions**).
-- `students.html` — Students portal with interactive outdoor play quests, live field-minutes preview, and role highlights.
-- `parents.html` — Parents portal with an interactive daily screen-to-field balance planner and family safety highlights.
-- `institutions.html` — Institutions portal for schools, sports clubs, and community centers with interactive program previews.
-- `css/styles.css` — Shared design system (responsive desktop/tablet/mobile layout with app-style mobile bottom navigation).
-- `js/app.js` — Zero-dependency vanilla JavaScript powering interactive previews and the onboarding modal.
+- `index.html` — Main landing screen with the colorful underlined **Playground — from screen to field** logo, the interactive 4-round **Football Position Finder** (with mini-pitch & 6 famous player portraits), and three linked football hubs (**Rules of Football**, **World-Class Techniques**, **Global Football Happenings**).
+- `rules.html` — Official Laws of the Game explained simply with category filters and an interactive **"You Make the Call!"** mini referee quiz.
+- `techniques.html` — 12 world-class techniques used by famous players, filterable by skill category with difficulty badges, field drills, and a persistent **My Field Practice Plan** tracker.
+- `happenings.html` — Recent global-scale football happenings (2026 FIFA World Cup, UEFA Champions League, Ballon d'Or, Women's Champions League, Copa Libertadores, and FIFA Intercontinental Cup) plus a 2026 Global Honors Board.
+- `students.html`, `parents.html`, `institutions.html` — Original role preview pages preserved in the repository.
+- `css/styles.css` — Shared responsive design system with app-style mobile bottom navigation.
+- `js/app.js` & `js/position-quiz.js` — Zero-dependency vanilla JavaScript powering the Position Finder, player portrait cards, hub filters, referee quiz, and practice plan tracker.
 - `assets/logo.svg` & `assets/favicon.svg` — Vector logo and icon assets.
 - `manifest.webmanifest` — Progressive Web App (PWA) manifest for home-screen installation and future mobile packaging.
 
@@ -18,13 +19,7 @@ A lightweight, responsive, mobile-ready web application designed to get kids off
 Open `index.html` directly in any browser, or serve locally:
 
 ```bash
-python3 -m http.server 8000
+python3 -m http.server 8765
 ```
 
-Then visit `http://localhost:8000`.
-
-## Making It a Mobile App Later
-
-Because the app is built with clean, self-contained HTML, CSS, and JS plus `manifest.webmanifest`:
-1. **Install as a PWA** directly on iOS/Android from the browser ("Add to Home Screen").
-2. **Wrap for App Store / Google Play** using [Capacitor](https://capacitorjs.com/) by pointing `webDir` to this folder.
+Then visit `http://localhost:8765`.

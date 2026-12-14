@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#179E68" />
+  <meta name="description" content="World-Class Techniques Used by Players — Playground: From Screen to Field. Study iconic skills and build your field practice plan." />
+  <title>World-Class Techniques — Playground: From Screen to Field</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body data-page="techniques">
+  <!-- Top Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" aria-label="Playground home">
+        <span class="brand-lockup brand-lockup--nav">
+          <span class="brand-wordmark" aria-hidden="true">
+            <span class="l1">P</span><span class="l2">l</span><span class="l3">a</span><span class="l4">y</span><span class="l5">g</span><span class="l6">r</span><span class="l7">o</span><span class="l8">u</span><span class="l9">n</span><span class="l10">d</span>
+          </span>
+          <svg class="brand-underline" viewBox="0 0 220 10" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="nav-grad-t" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FF595E" />
+                <stop offset="35%" stop-color="#F5B700" />
+                <stop offset="70%" stop-color="#2EB85C" />
+                <stop offset="100%" stop-color="#7209B7" />
+              </linearGradient>
+            </defs>
+            <path d="M 3 5 Q 65 1, 112 5 T 217 4" stroke="url(#nav-grad-t)" stroke-width="4.2" stroke-linecap="round" />
+          </svg>
+          <span class="brand-tagline">from screen to field</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Hub navigation">
+        <a href="./rules.html" class="nav-pill" data-role="rules"><span class="nav-dot nav-dot--rules"></span>Rules of Football</a>
+        <a href="./techniques.html" class="nav-pill is-active" data-role="techniques"><span class="nav-dot nav-dot--techniques"></span>World-Class Techniques</a>
+        <a href="./happenings.html" class="nav-pill" data-role="happenings"><span class="nav-dot nav-dot--happenings"></span>Global Happenings</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="subpage-main">
+    <div class="container">
+      <a href="./index.html" class="back-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <path d="m12 19-7-7 7-7"></path>
+        </svg>
+        Back to Main Screen
+      </a>
+
+      <!-- Techniques Hero -->
+      <section class="role-hero">
+        <div>
+          <span class="role-badge">Master the Craft</span>
+          <h1>World-Class Techniques Used by Pro Players.</h1>
+          <p>
+            From Messi's signature body feint and Modrić's outside-foot trivela to Van Dijk's recovery defending—explore 12 elite football skills and add your favorites to a personal field practice plan.
+          </p>
+          <div class="hero-actions">
+            <a href="#technique-library" class="btn btn-primary">Browse All 12 Techniques</a>
+            <a href="./index.html#position-quiz" class="btn btn-secondary">Find Your Position First</a>
+          </div>
+        </div>
+
+        <aside class="hero-stat-panel" aria-label="Technique library stats">
+          <p class="stat-panel-title">
+            Your Field Practice Plan
+            <span>Saved Locally</span>
+          </p>
+          <div class="stat-grid">
+            <div class="stat-box">
+              <div class="stat-value" id="practice-plan-count">0</div>
+              <div class="stat-label">Skills In Your Plan</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">12</div>
+              <div class="stat-label">World-Class Moves</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">5</div>
+              <div class="stat-label">Skill Categories</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">15m</div>
+              <div class="stat-label">Daily Drill Target</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Interactive Technique Library -->
+      <section class="section-block" id="technique-library">
+        <div class="section-header">
+          <div>
+            <h2>Signature Skills &amp; Pro Playbook</h2>
+            <p>Filter by skill type and click <strong>+ Add to Plan</strong> on the moves you want to practice outdoors today.</p>
+          </div>
+        </div>
+
+        <div class="preview-panel">
+          <div class="filter-tabs" role="tablist" aria-label="Filter techniques by category" data-hub-filters="[data-tech-item]">
+            <button type="button" class="filter-tab is-active" data-hub-filter="all">All 12 Techniques</button>
+            <button type="button" class="filter-tab" data-hub-filter="dribbling">1v1 Dribbling</button>
+            <button type="button" class="filter-tab" data-hub-filter="turning">First Touch &amp; Turning</button>
+            <button type="button" class="filter-tab" data-hub-filter="passing">Passing &amp; Vision</button>
+            <button type="button" class="filter-tab" data-hub-filter="finishing">Finishing &amp; Set Pieces</button>
+            <button type="button" class="filter-tab" data-hub-filter="defending">Defending &amp; Goalkeeping</button>
+          </div>
+
+          <div class="preview-cards">
+            <!-- 1. Body Feint -->
+            <article class="activity-card" data-tech-item data-category="dribbling">
+              <div class="activity-meta">
+                <span class="activity-pill">1v1 Dribbling</span>
+                <span class="diff-pill diff-pill--starter">Starter</span>
+              </div>
+              <h3>Body Feint &amp; Shoulder Drop</h3>
+              <div class="technique-masters"><span>Famous Masters:</span> Lionel Messi, Lamine Yamal</div>
+              <p>Drop one shoulder and step lightly to sell a fake direction, then explode the opposite way using the outside of your other foot without touching the ball until the burst.</p>
+              <div class="technique-drill"><strong>Field Drill:</strong> Set 4 cones 3m apart; sell the shoulder drop a full step before each cone, then accelerate out.</div>
+              <div class="activity-footer">
+                <span>Best for: Wingers, Playmakers</span>
+                <button type="button" class="join-btn" data-practice-id="body-feint">+ Add to Plan</button>
+              </div>
+            </article>
+
+            <!-- 2. Stepovers -->
+            <article class="activity-card" data-tech-item data-category="dribbling">
+              <div class="activity-meta">
+                <span class="activity-pill">1v1 Dribbling</span>
+                <span class="diff-pill diff-pill--starter">Starter</span>
+              </div>
+              <h3>Stepovers (Scissors)</h3>
+              <div class="technique-masters"><span>Famous Masters:</span> Cristiano Ronaldo, Kylian Mbappé</div>
+              <p>Circle one foot from inside to outside around the ball to freeze the defender's hips, then push past into open space with the outside of your opposite foot.</p>
+              <div class="technique-drill"><strong>Field Drill:</strong> Practice single and double stepovers at jogging speed before exploding past a marker cone.</div>
+              <div class="activity-footer">
+                <span>Best for: Wingers, Strikers</span>
+                <button type="button" class="join-btn" data-practice-id="stepovers">+ Add to Plan</button>
+              </div>
+            </article>
+
+            <!-- 3. Elastico -->
+            <article class="activity-card" data-tech-item data-category="dribbling">
+              <div class="activity-meta">
+                <span class="activity-pill">1v1 Dribbling</span>
+                <span class="diff-pill diff-pill--pro">Pro</span>
+              </div>
+              <h3>Elastico (Flip-Flap)</h3>
+              <div class="technique-masters"><span>Famous Masters:</span> Ronaldinho, Neymar, Vinícius Júnior</div>
+              <p>Push the ball slightly outward with the outside of your strong foot, then snap your ankle immediately to whip it back inside in one fluid whip motion.</p>
+              <div class="technique-drill"><strong>Field Drill:</strong> Keep your standing knee bent and master the outside-to-inside snap standing still before adding speed.</div>
+              <div class="activity-footer">
+                <span>Best for: Wingers, Creative #10s</span>
+                <button type="button" class="join-btn" data-practice-id="elastico">+ Add to Plan</button>
+              </div>
+            </article>
+
+            <!-- 4. La Croqueta -->
+            <article class="activity-card" data-tech-item data-category="turning">
+              <div class="activity-meta">
+                <span class="activity-pill">First Touch &amp; Turning</span>
+                <span class="diff-pill diff-pill--starter">Starter</span>
+              </div>
+              <h3>La Croqueta</h3>
+              <div class="technique-masters"><span>Famous Masters:</span> Andrés Iniesta, Pedri</div>
+              <p>Glide the ball quickly from the inside of one foot across to the inside of the other foot, slipping cleanly through tight gaps between two closing defenders.</p>
+              <div class="technique-drill"><strong>Field Drill:</strong> Place two cones 1 meter apart as a "defender gate" and shift the ball smoothly through at match pace.</div>
+              <div class="activity-footer">
+                <span>Best for: Midfielders, Wingers</span>
+                <button type="button" class="join-btn" data-practice-id="la-croqueta">+ Add to Plan</button>
+              </div>
+            </article>
+
+            <!-- 5. Cruyff Turn -->
+            <article class="activity-card" data-tech-item data-category="turning">
+              <div class="activity-meta">
+                <span class="activity-pill">First Touch &amp; Turning</span>
+                <span class="diff-pill diff-pill--starter">Starter</span>
+              </div>
+              <h3>The Cruyff Turn</h3>
+              <div class="technique-masters"><span>Famous Masters:</span> Johan Cruyff, Jamal Musiala</div>
+              <p>Fake a cross or shot to make the defender lunge, then hook the ball sharply behind your standing leg with the inside of your foot and spin 180 degrees into space.</p>
+              <div class="technique-drill"><strong>Field Drill:</strong> Dribble toward the touchline, fake a big cross with your arms up, and snap a crisp Cruyff Turn back inside.</div>
+              <div class="activity-footer">
+                <span>Best for: Every Outfield Position</span>
+                <button type="button" class="join-btn" data-practice-id="cruyff-turn">+ Add to Plan</button>
+              </div>
+            </article>
+
+            <!-- 6. Marseille Roulette -->
+            <article class="activity-card" data-tech-item data-category="turning">
+              <div class="activity-meta">
+                <span class="activity-pill">First Touch &amp; Turning</span>
+                <span class="diff-pill diff-pill--intermediate">Intermediate</span>
+              </div>
+              <h3>Marseille Roulette (360° Spin)</h3>
+              <div class="technique-masters"><span>Famous Masters:</span> Zinedine Zidane, Jude Bellingham</div>
+              <p>Drag the ball back with the sole of one foot while spinning your body to shield it from an oncoming tackler, then sweep it away with the sole of your other foot.</p>
+              <div class="technique-drill"><strong>Field Drill:</strong> Practice two-touch sole drags while rotating 360° around a central cone without losing balance.</div>
+              <div class="activity-footer">
+                <span>Best for: Central &amp; Attacking Midfielders</span>
+                <button type="button" class="join-btn" data-practice-id="roulette">+ Add to Plan</button>
+              </div>
+            </article>
+
+            <!-- 7. Trivela -->
+            <article class="activity-card" data-tech-item data-category="passing">
+              <div class="activity-meta">
+                <span class="activity-pill">Passing &amp; Vision</span>
+                <span class="diff-pill diff-pill--pro">Pro</span>
+              </div>
+              <h3>Trivela (Outside-Foot Curve)</h3>
+              <div class="technique-masters"><span>Famous Masters:</span> Luka Modrić, Ricardo Quaresma</div>
+              <p>Strike across the outside edge of the ball with the outside of your laces to bend passes or shots away from defenders and goalkeepers without switching feet.</p>
+              <div class="technique-drill"><strong>Field Drill:</strong> Aim 3 meters outside a target cone 20m away and bend outside-foot passes around a mannequin or bag.</div>
+              <div class="activity-footer">
+                <span>Best for: Playmakers, Wingers, Full-Backs</span>
+                <button type="button" class="join-btn" data-practice-id="trivela">+ Add to Plan</button>
+              </div>
+            </article>
+
+            <!-- 8. Disguised Through Ball -->
+            <article class="activity-card" data-tech-item data-category="passing">
+              <div class="activity-meta">
+                <span class="activity-pill">Passing &amp; Vision</span>
+                <span class="diff-pill diff-pill--intermediate">Intermediate</span>
+              </div>
+              <h3>Disguised Line-Breaking Through Ball</h3>
+              <div class="technique-masters"><span>Famous Masters:</span> Kevin De Bruyne, Martin Ødegaard</div>
+              <p>Shape your hips and eyes toward the wide wing to pull defenders apart, then open your ankle at the last millisecond to slide a weighted pass straight behind the back line.</p>
+              <div class="technique-drill"><strong>Field Drill:</strong> Look right while sliding a firm inside-foot pass through a narrow cone gate on your left into a teammate's stride.</div>
+              <div class="activity-footer">
+                <span>Best for: Playmakers, Deep Midfielders</span>
+                <button type="button" class="join-btn" data-practice-id="through-ball">+ Add to Plan</button>
+              </div>
+            </article>
+
+            <!-- 9. Knuckleball & Whipped Free Kick -->
+            <article class="activity-card" data-tech-item data-category="finishing">
+              <div class="activity-meta">
+                <span class="activity-pill">Finishing &amp; Set Pieces</span>
+                <span class="diff-pill diff-pill--pro">Pro</span>
+              </div>
+              <h3>Whipped &amp; Knuckleball Free Kick</h3>
+              <div class="technique-masters"><span>Famous Masters:</span> Declan Rice, Trent Alexander-Arnold, Cristiano Ronaldo</div>
+              <p>Wrap your instep around the ball for top-corner curl over the wall, or strike dead-center through the valve with a locked ankle to create unpredictable late dip and swerve.</p>
+              <div class="technique-drill"><strong>Field Drill:</strong> Start 18m out with a wall of cones; focus on consistent plant-foot placement and smooth follow-through.</div>
+              <div class="activity-footer">
+                <span>Best for: Set-Piece Specialists</span>
+                <button type="button" class="join-btn" data-practice-id="free-kick">+ Add to Plan</button>
+              </div>
+            </article>
+
+            <!-- 10. Composed Chip & Panenka -->
+            <article class="activity-card" data-tech-item data-category="finishing">
+              <div class="activity-meta">
+                <span class="activity-pill">Finishing &amp; Set Pieces</span>
+                <span class="diff-pill diff-pill--intermediate">Intermediate</span>
+              </div>
+              <h3>Composed Chip &amp; Finesse Finish</h3>
+              <div class="technique-masters"><span>Famous Masters:</span> Lionel Messi, Kylian Mbappé, Harry Kane</div>
+              <p>Read the rushing goalkeeper's commitment early, then scoop softly underneath the ball with quick backspin—or open your hips to curl smoothly into the far bottom corner.</p>
+              <div class="technique-drill"><strong>Field Drill:</strong> Practice 1v1 finishes where a partner rushes out 3 steps, forcing a calm decision between low corner or soft chip.</div>
+              <div class="activity-footer">
+                <span>Best for: Strikers, Wingers</span>
+                <button type="button" class="join-btn" data-practice-id="chip-finish">+ Add to Plan</button>
+              </div>
+            </article>
+
+            <!-- 11. Jockeying & Recovery Tackle -->
+            <article class="activity-card" data-tech-item data-category="defending">
+              <div class="activity-meta">
+                <span class="activity-pill">Defending &amp; GK</span>
+                <span class="diff-pill diff-pill--intermediate">Intermediate</span>
+              </div>
+              <h3>Side-On Jockeying &amp; Clean Recovery</h3>
+              <div class="technique-masters"><span>Famous Masters:</span> Virgil van Dijk, William Saliba, Rodri</div>
+              <p>Stay low on the balls of your feet with a side-on stance to force attackers onto their weaker foot—never diving in until they take a heavy touch you can cleanly win.</p>
+              <div class="technique-drill"><strong>Field Drill:</strong> 1v1 channel shadowing without tackling for 10 seconds to build patience, footwork, and hip angle control.</div>
+              <div class="activity-footer">
+                <span>Best for: Defenders, Defensive Mids</span>
+                <button type="button" class="join-btn" data-practice-id="jockeying">+ Add to Plan</button>
+              </div>
+            </article>
+
+            <!-- 12. Sweeper-Keeper & Split-Save -->
+            <article class="activity-card" data-tech-item data-category="defending">
+              <div class="activity-meta">
+                <span class="activity-pill">Defending &amp; GK</span>
+                <span class="diff-pill diff-pill--pro">Pro</span>
+              </div>
+              <h3>Sweeper-Keeper &amp; 1v1 Split-Save</h3>
+              <div class="technique-masters"><span>Famous Masters:</span> Manuel Neuer, Alisson Becker, Unai Simón</div>
+              <p>Position aggressively to sweep up long balls behind your defense, and close angles fast in 1v1s by staying set before spreading wide with a clean barrier block.</p>
+              <div class="technique-drill"><strong>Field Drill:</strong> Combine rapid set-position footwork across the 6-yard box with crisp first-time outlet passes to both wings.</div>
+              <div class="activity-footer">
+                <span>Best for: Goalkeepers</span>
+                <button type="button" class="join-btn" data-practice-id="sweeper-keeper">+ Add to Plan</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom CTA -->
+      <section class="cta-banner">
+        <div>
+          <h2>See these techniques on football's biggest stage</h2>
+          <p>Check out recent global-scale football happenings—from the 2026 FIFA World Cup to the UEFA Champions League and Ballon d'Or.</p>
+        </div>
+        <a href="./happenings.html" class="btn btn-white">Explore Global Happenings &rarr;</a>
+      </section>
+
+      <!-- Switch Hubs -->
+      <div class="other-portals">
+        <span>Keep exploring Playground:</span>
+        <div class="other-portals-links">
+          <a href="./rules.html" class="btn btn-outline">Rules of Football</a>
+          <a href="./happenings.html" class="btn btn-outline">Global Football Happenings</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Playground: From Screen to Field &bull; World-Class Techniques</div>
+  </footer>
+
+  <!-- Mobile Bottom Nav -->
+  <nav class="mobile-tabbar" aria-label="Mobile navigation">
+    <a href="./index.html" class="mobile-tab" data-tab="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      Home
+    </a>
+    <a href="./rules.html" class="mobile-tab" data-tab="rules">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      Rules
+    </a>
+    <a href="./techniques.html" class="mobile-tab is-active" data-tab="techniques">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      Skills
+    </a>
+    <a href="./happenings.html" class="mobile-tab" data-tab="happenings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      Global
+    </a>
+  </nav>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
