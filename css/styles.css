@@ -2480,3 +2480,590 @@ body[data-page="happenings"] {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ==========================================================================
+   Scout Card "Continue Your Football Journey" Callout & Home Mission Banner
+   ========================================================================== */
+
+.journey-cta-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 22px 24px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ECFDF3 0%, #EEF8FF 55%, #FFF8EB 100%);
+  border: 2px solid rgba(46, 184, 92, 0.28);
+  margin-bottom: 20px;
+}
+
+.journey-cta-copy {
+  max-width: 640px;
+}
+
+.journey-kicker {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: #FFFFFF;
+  color: #15803D;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: 1px solid rgba(46, 184, 92, 0.25);
+  margin-bottom: 8px;
+}
+
+.journey-cta-copy h4 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  margin: 0 0 6px;
+  color: var(--ink-primary);
+  line-height: 1.22;
+}
+
+.journey-cta-copy p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+}
+
+.btn-journey-start {
+  background: linear-gradient(135deg, #2EB85C, #00A896);
+  color: #FFFFFF;
+  padding: 14px 24px;
+  font-size: 1rem;
+  box-shadow: 0 10px 24px rgba(0, 168, 150, 0.28);
+  white-space: nowrap;
+}
+
+.btn-journey-start:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+/* Home Screen Mission Banner: "Play. Learn. Grow." */
+.mission-banner {
+  margin-top: 38px;
+  padding: 28px 30px;
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  border: 2px solid var(--border-soft);
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
+}
+
+.mission-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: linear-gradient(90deg, #FF595E, #FFCA3A, #2EB85C, #1982C4, #7209B7);
+}
+
+.mission-banner-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.mission-kicker {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #00A896;
+  background: #ECFEFF;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 8px;
+}
+
+.mission-banner h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.8vw, 1.85rem);
+  margin: 0 0 8px;
+  color: var(--ink-primary);
+  line-height: 1.2;
+}
+
+.mission-banner p {
+  margin: 0;
+  max-width: 680px;
+  font-size: 0.95rem;
+  color: var(--ink-secondary);
+}
+
+.btn-mission-academy {
+  background: linear-gradient(135deg, #00A896, #1982C4);
+  color: #FFFFFF;
+  box-shadow: 0 8px 20px rgba(25, 130, 196, 0.24);
+  white-space: nowrap;
+}
+
+.btn-mission-academy:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.values-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.value-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 13px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-canvas);
+  border: 1.5px solid var(--border-soft);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.value-pill::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--v-color, #2EB85C);
+}
+
+/* ==========================================================================
+   Playground Academy Page (Registration, Confirmation & 3-Tab Dashboard)
+   ========================================================================== */
+
+body[data-page="academy"] {
+  --role-primary: #00A896;
+  --role-secondary: #1982C4;
+  --role-soft: #ECFEFF;
+  --role-gradient: linear-gradient(135deg, #00A896 0%, #1982C4 60%, #4361EE 100%);
+}
+
+.nav-pill.is-active[data-role="academy"] {
+  background: #ECFEFF;
+  color: #008A7B;
+}
+
+.nav-dot--academy {
+  background: #00A896;
+}
+
+.mobile-tab.is-active[data-tab="academy"] {
+  color: #00A896;
+}
+
+/* Registration Card */
+.academy-register-card,
+.academy-success-card {
+  position: relative;
+  background: var(--surface);
+  border-radius: var(--radius-xl);
+  border: 2px solid var(--border-soft);
+  box-shadow: var(--shadow-lg);
+  padding: 36px 34px;
+  overflow: hidden;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.academy-register-card::before,
+.academy-success-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: var(--role-gradient);
+}
+
+.academy-reg-header {
+  margin-bottom: 24px;
+}
+
+.academy-reg-header h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.6vw, 2.5rem);
+  margin: 0 0 8px;
+  line-height: 1.15;
+}
+
+.academy-reg-header p {
+  margin: 0;
+  color: var(--ink-secondary);
+  font-size: 0.98rem;
+}
+
+.academy-reg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-soft);
+}
+
+/* Confirmation Screen ("You Are Now Registered!") */
+.academy-success-card {
+  text-align: center;
+}
+
+.academy-success-badge {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2EB85C, #00A896);
+  color: #FFFFFF;
+  font-size: 2.1rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 16px;
+  box-shadow: 0 10px 26px rgba(46, 184, 92, 0.3);
+}
+
+.academy-success-card h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  margin: 0 0 10px;
+  color: var(--ink-primary);
+}
+
+.academy-success-sub {
+  margin: 0 auto 24px;
+  max-width: 560px;
+  color: var(--ink-secondary);
+  font-size: 1rem;
+}
+
+.academy-pass-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  text-align: left;
+  margin-bottom: 26px;
+}
+
+.pass-item {
+  background: var(--bg-canvas);
+  border: 1.5px solid var(--border-soft);
+  border-radius: 14px;
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.pass-item span {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+}
+
+.pass-item strong {
+  font-size: 0.94rem;
+  color: var(--ink-primary);
+}
+
+/* Dashboard 3-Section Tabs */
+.academy-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  background: var(--surface);
+  padding: 8px;
+  border-radius: 20px;
+  border: 1.5px solid var(--border-soft);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 28px;
+}
+
+.academy-tab {
+  padding: 13px 16px;
+  border-radius: 14px;
+  border: none;
+  background: transparent;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  transition: all 0.18s ease;
+}
+
+.academy-tab:hover {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+.academy-tab.is-active {
+  background: var(--role-primary);
+  color: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(0, 168, 150, 0.25);
+}
+
+.academy-tab-panel {
+  display: none;
+  animation: quizFadeIn 0.22s ease;
+}
+
+.academy-tab-panel.is-active {
+  display: block;
+}
+
+/* Facility Tags */
+.facility-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.facility-tags span {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  border: 1px solid var(--border-soft);
+  color: var(--ink-secondary);
+}
+
+/* Coach Cards */
+.coach-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.coach-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.coach-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.coach-header h3 {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  margin: 0 0 2px;
+}
+
+.coach-license {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--role-primary);
+}
+
+.coach-card p {
+  margin: 0;
+  font-size: 0.89rem;
+  color: var(--ink-secondary);
+}
+
+/* My Profile Tab */
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.profile-summary-box {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.profile-detail {
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-soft);
+  border-radius: 14px;
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.profile-detail span {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+}
+
+.profile-detail strong {
+  font-size: 0.92rem;
+  color: var(--ink-primary);
+}
+
+.attendance-box {
+  padding-top: 18px;
+  border-top: 1px dashed var(--border-strong);
+}
+
+.attendance-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.attendance-header h3 {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  margin: 0 0 2px;
+}
+
+.attendance-header p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--ink-secondary);
+}
+
+.attendance-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.attendance-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 13px;
+  border-radius: 12px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-soft);
+  font-size: 0.85rem;
+}
+
+.attendance-list li strong {
+  color: var(--role-primary);
+}
+
+.attendance-empty {
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
+/* Life-Skills Character Badges */
+.life-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.life-skill-btn {
+  text-align: left;
+  padding: 11px 13px;
+  border-radius: 14px;
+  border: 1.5px solid var(--border-soft);
+  background: var(--bg-canvas);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  transition: all 0.16s ease;
+}
+
+.life-skill-btn:hover {
+  border-color: var(--role-primary);
+}
+
+.life-skill-btn strong {
+  font-size: 0.89rem;
+  color: var(--ink-primary);
+}
+
+.life-skill-btn span {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.life-skill-btn.is-earned {
+  background: #ECFDF3;
+  border-color: #2EB85C;
+}
+
+.life-skill-btn.is-earned strong::after {
+  content: ' ✓';
+  color: #15803D;
+}
+
+.settings-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.settings-saved-msg {
+  margin: 10px 0 0;
+  min-height: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #15803D;
+}
+
+@media (max-width: 900px) {
+  .profile-grid,
+  .academy-pass-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .academy-register-card,
+  .academy-success-card,
+  .mission-banner {
+    padding: 24px 18px;
+  }
+
+  .academy-tabs,
+  .profile-summary-box,
+  .life-skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
