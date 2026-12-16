@@ -9,6 +9,7 @@
 
   const STORAGE_KEY = 'playground_football_scout_v1';
   const PHOTO_CACHE_KEY = 'playground_player_photos_v1';
+  const ACADEMY_PLAYER_KEY = 'playground_academy_player_v1';
 
   /* ------------------------------------------------------------------------
      Position Database (6 Distinct Roles + 6 World-Famous Players Each)
@@ -885,6 +886,19 @@
       )
       .join('');
 
+    const featuredPlayer = rec.primary.players[0]?.name || 'a pro star';
+    let isRegistered = false;
+    try {
+      const regRaw = localStorage.getItem(ACADEMY_PLAYER_KEY);
+      if (regRaw) {
+        const regObj = JSON.parse(regRaw);
+        isRegistered = Boolean(regObj && regObj.registered);
+      }
+    } catch (_) {}
+
+    const journeyHref = isRegistered ? './academy.html' : './academy.html?register=1';
+    const journeyBtnText = isRegistered ? 'Open My Academy Dashboard →' : "Let's Get Started →";
+
     resultContainer.innerHTML = `
       <div class="scout-card" style="--scout-accent: ${rec.primary.accent};">
         <div class="scout-card-header">
@@ -945,6 +959,15 @@
           <div class="pro-players-grid">
             ${playersHtml}
           </div>
+        </div>
+
+        <div class="journey-cta-box">
+          <div class="journey-cta-copy">
+            <span class="journey-kicker">Academy Registered Player</span>
+            <h4>&ldquo;Continue Your Football Journey to Become Like This Player!&rdquo;</h4>
+            <p>Ready to train like <strong>${escapeHtml(featuredPlayer)}</strong>? Register for Playground Academy to access local pitches, youth coaches, training schedules, and your player profile.</p>
+          </div>
+          <a href="${journeyHref}" class="btn btn-journey-start" id="scout-lets-get-started">${journeyBtnText}</a>
         </div>
 
         <div class="scout-actions">
@@ -1010,7 +1033,16 @@
     const rec = computeRecommendation(data);
 
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      localStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify({
+          ...data,
+          matchedPosition: rec.roleFlavor,
+          matchedShortPosition: rec.primary.shortName,
+          matchedCode: rec.pitchBadge || rec.primary.code.split(' ')[0],
+          featuredPlayer: rec.primary.players[0]?.name || '',
+        })
+      );
     } catch (_) {}
 
     renderResult(data, rec);
