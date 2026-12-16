@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#00A896" />
+  <meta name="description" content="Playground Academy — Register as a player, explore academy locations & coaches, and track your football progress and life skills." />
+  <title>Playground Academy — From Screen to Field</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body data-page="academy">
+  <!-- Top Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" aria-label="Playground home">
+        <span class="brand-lockup brand-lockup--nav">
+          <span class="brand-wordmark" aria-hidden="true">
+            <span class="l1">P</span><span class="l2">l</span><span class="l3">a</span><span class="l4">y</span><span class="l5">g</span><span class="l6">r</span><span class="l7">o</span><span class="l8">u</span><span class="l9">n</span><span class="l10">d</span>
+          </span>
+          <svg class="brand-underline" viewBox="0 0 220 10" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="nav-grad-a" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FF595E" />
+                <stop offset="35%" stop-color="#F5B700" />
+                <stop offset="70%" stop-color="#2EB85C" />
+                <stop offset="100%" stop-color="#7209B7" />
+              </linearGradient>
+            </defs>
+            <path d="M 3 5 Q 65 1, 112 5 T 217 4" stroke="url(#nav-grad-a)" stroke-width="4.2" stroke-linecap="round" />
+          </svg>
+          <span class="brand-tagline">from screen to field</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Hub navigation">
+        <a href="./rules.html" class="nav-pill" data-role="rules"><span class="nav-dot nav-dot--rules"></span>Rules of Football</a>
+        <a href="./techniques.html" class="nav-pill" data-role="techniques"><span class="nav-dot nav-dot--techniques"></span>World-Class Techniques</a>
+        <a href="./happenings.html" class="nav-pill" data-role="happenings"><span class="nav-dot nav-dot--happenings"></span>Global Happenings</a>
+        <a href="./academy.html" class="nav-pill is-active" data-role="academy"><span class="nav-dot nav-dot--academy"></span>Academy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="subpage-main">
+    <div class="container">
+      <a href="./index.html" class="back-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <path d="m12 19-7-7 7-7"></path>
+        </svg>
+        Back to Main Screen
+      </a>
+
+      <!-- =================================================================
+           VIEW 1: ACADEMY REGISTERED PLAYER — SIGN-UP FORM
+           ================================================================= -->
+      <section id="academy-register-view" class="academy-register-card" style="display:none;">
+        <div class="academy-reg-header">
+          <span class="role-badge">Academy Registered Player &bull; Ages 10–14</span>
+          <h1>Become an Official Playground Academy Player</h1>
+          <p id="reg-intro-copy">
+            Step off the screen and onto the pitch! Complete your player registration below to unlock academy locations, certified youth coaches, training schedules, and your personal progress dashboard.
+          </p>
+        </div>
+
+        <form id="academy-reg-form" class="academy-reg-form">
+          <div class="quiz-grid-2">
+            <div class="form-field">
+              <label for="reg-name">Player Full Name *</label>
+              <input type="text" id="reg-name" required placeholder="e.g., Aarav Sharma" />
+            </div>
+
+            <div class="form-field">
+              <label for="reg-age">Player Age (10–14) *</label>
+              <select id="reg-age" required>
+                <option value="10">10 years old (U11 Foundation)</option>
+                <option value="11">11 years old (U11 Foundation)</option>
+                <option value="12" selected>12 years old (U13 Development)</option>
+                <option value="13">13 years old (U13 Development)</option>
+                <option value="14">14 years old (U14 Match-Ready)</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="reg-position">Football Position</label>
+              <input type="text" id="reg-position" placeholder="e.g., Winger, Striker, Midfielder..." />
+            </div>
+
+            <div class="form-field">
+              <label for="reg-foot">Strongest Foot</label>
+              <select id="reg-foot">
+                <option value="Right Foot">Right Foot</option>
+                <option value="Left Foot">Left Foot</option>
+                <option value="Both Feet">Both Feet</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="reg-parent-name">Parent / Guardian Name *</label>
+              <input type="text" id="reg-parent-name" required placeholder="e.g., Priya Sharma" />
+            </div>
+
+            <div class="form-field">
+              <label for="reg-parent-contact">Parent / Guardian Email or Phone *</label>
+              <input type="text" id="reg-parent-contact" required placeholder="parent@example.com or +1 555-0123" />
+            </div>
+
+            <div class="form-field">
+              <label for="reg-ground">Preferred Academy Ground *</label>
+              <select id="reg-ground" required>
+                <option value="North Valley Turf Ground">North Valley Turf Ground</option>
+                <option value="Riverside Youth Pitch">Riverside Youth Pitch</option>
+                <option value="Oakwood Community Stadium">Oakwood Community Stadium</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="reg-batch">Preferred Training Schedule *</label>
+              <select id="reg-batch" required>
+                <option value="Tue &amp; Thu — 4:30 PM to 6:00 PM">Tue &amp; Thu — 4:30 PM to 6:00 PM</option>
+                <option value="Wed &amp; Fri — 4:30 PM to 6:00 PM">Wed &amp; Fri — 4:30 PM to 6:00 PM</option>
+                <option value="Sat &amp; Sun — 9:00 AM to 10:30 AM">Sat &amp; Sun — 9:00 AM to 10:30 AM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="academy-reg-actions">
+            <button type="submit" class="btn btn-primary" id="btn-complete-registration">Complete Academy Registration &rarr;</button>
+            <button type="button" class="btn btn-outline" id="btn-preview-dashboard">Preview Dashboard First</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- =================================================================
+           VIEW 2: CONFIRMATION — "YOU ARE NOW REGISTERED!"
+           ================================================================= -->
+      <section id="academy-success-view" class="academy-success-card" style="display:none;" aria-live="polite">
+        <div class="academy-success-badge" aria-hidden="true">&#10003;</div>
+        <span class="role-badge">Official Academy Player</span>
+        <h1>You Are Now Registered!</h1>
+        <p class="academy-success-sub">
+          Welcome to <strong>Playground: From Screen to Field</strong>. Your academy pass is ready—time to lace up your boots and meet your coaches!
+        </p>
+
+        <div class="academy-pass-grid" id="academy-pass-summary"></div>
+
+        <div class="academy-success-actions">
+          <button type="button" class="btn btn-primary" id="btn-enter-dashboard">Enter Main Dashboard &rarr;</button>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           VIEW 3: MAIN ACADEMY DASHBOARD (3 SECTIONS)
+           ================================================================= -->
+      <div id="academy-dashboard-view" style="display:none;">
+        <!-- Dashboard Hero -->
+        <section class="role-hero">
+          <div>
+            <span class="role-badge" id="dash-status-badge">Playground Academy Dashboard</span>
+            <h1 id="dash-welcome-title">Welcome to Playground Academy!</h1>
+            <p>
+              <strong>&ldquo;Play. Learn. Grow. Become a Better Player and a Better Person.&rdquo;</strong> Explore our grounds and schedules, meet your certified coaches, and track your real-field progress below.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary" id="dash-quick-register-btn" style="display:none;">Register as Academy Player</button>
+              <a href="./index.html#position-quiz" class="btn btn-secondary">View My Scout Card</a>
+            </div>
+          </div>
+
+          <aside class="hero-stat-panel" aria-label="Academy progress overview">
+            <p class="stat-panel-title">
+              Player Field Snapshot
+              <span id="dash-player-id-label">Guest Preview</span>
+            </p>
+            <div class="stat-grid">
+              <div class="stat-box">
+                <div class="stat-value" id="dash-stat-sessions">0</div>
+                <div class="stat-label">Sessions Attended</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-value" id="dash-stat-rsvps">0</div>
+                <div class="stat-label">Upcoming RSVPs</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-value" id="dash-stat-techniques">0</div>
+                <div class="stat-label">Skills In Plan</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-value" id="dash-stat-values">0 / 7</div>
+                <div class="stat-label">Life-Skill Badges</div>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <!-- Dashboard 3-Section Tabs -->
+        <div class="academy-tabs" role="tablist" aria-label="Academy Dashboard Sections">
+          <button type="button" class="academy-tab is-active" role="tab" aria-selected="true" data-dash-tab="locations">
+            A. Locations &amp; Facilities
+          </button>
+          <button type="button" class="academy-tab" role="tab" aria-selected="false" data-dash-tab="coaches">
+            B. Coach Profiles &amp; Training
+          </button>
+          <button type="button" class="academy-tab" role="tab" aria-selected="false" data-dash-tab="profile">
+            C. My Profile
+          </button>
+        </div>
+
+        <!-- ===============================================================
+             TAB A: ACADEMY LOCATIONS AND FACILITIES
+             =============================================================== -->
+        <section class="academy-tab-panel is-active" data-dash-panel="locations">
+          <div class="section-block">
+            <div class="section-header">
+              <div>
+                <h2>Academy Locations &amp; Facilities</h2>
+                <p>Safe, youth-friendly football grounds with clear map directions and parent viewing zones.</p>
+              </div>
+            </div>
+
+            <div class="preview-cards">
+              <article class="activity-card">
+                <div class="activity-meta">
+                  <span class="activity-pill">Main Campus</span>
+                  <span class="activity-time">Floodlit 7v7 &amp; 11v11</span>
+                </div>
+                <h3>North Valley Turf Ground</h3>
+                <p>240 Meadowbrook Park Rd — Full FIFA-grade synthetic turf, dedicated goalkeeper zone, hydration station, first-aid desk, and shaded parent seating.</p>
+                <div class="facility-tags">
+                  <span>All-Weather Turf</span>
+                  <span>GK Zone</span>
+                  <span>Parent Seating</span>
+                  <span>First-Aid</span>
+                </div>
+                <div class="activity-footer">
+                  <span>Ages 10–14 &bull; Mon–Sun</span>
+                  <a href="https://maps.google.com/?q=North+Valley+Turf+Football+Ground" target="_blank" rel="noopener noreferrer" class="join-btn">Map Directions &nearr;</a>
+                </div>
+              </article>
+
+              <article class="activity-card">
+                <div class="activity-meta">
+                  <span class="activity-pill">Riverfront Pitch</span>
+                  <span class="activity-time">Natural Grass</span>
+                </div>
+                <h3>Riverside Youth Pitch</h3>
+                <p>85 Riverfront Athletics Way — Lush natural grass training pitches, agility cone lanes, locker rooms, bicycle racks, and drinking-water coolers.</p>
+                <div class="facility-tags">
+                  <span>Natural Grass</span>
+                  <span>Agility Track</span>
+                  <span>Bike Parking</span>
+                  <span>Locker Rooms</span>
+                </div>
+                <div class="activity-footer">
+                  <span>Ages 10–13 &bull; Tue–Sun</span>
+                  <a href="https://maps.google.com/?q=Riverside+Youth+Soccer+Pitch" target="_blank" rel="noopener noreferrer" class="join-btn">Map Directions &nearr;</a>
+                </div>
+              </article>
+
+              <article class="activity-card">
+                <div class="activity-meta">
+                  <span class="activity-pill">Match Arena</span>
+                  <span class="activity-time">Weekend Games</span>
+                </div>
+                <h3>Oakwood Community Stadium</h3>
+                <p>510 Oakwood Sports Complex — Match-day stadium pitch for weekend youth festivals, small-sided tournaments, covered benches, and family bleachers.</p>
+                <div class="facility-tags">
+                  <span>Match Pitch</span>
+                  <span>Family Stands</span>
+                  <span>Covered Benches</span>
+                  <span>Parking</span>
+                </div>
+                <div class="activity-footer">
+                  <span>Ages 10–14 &bull; Fri–Sun</span>
+                  <a href="https://maps.google.com/?q=Oakwood+Community+Stadium" target="_blank" rel="noopener noreferrer" class="join-btn">Map Directions &nearr;</a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <div class="section-header">
+              <div>
+                <h2>Upcoming Training Schedules &amp; Session Timings</h2>
+                <p>Tap <strong>Book Session</strong> to reserve your spot on the pitch and add it to your profile.</p>
+              </div>
+            </div>
+
+            <div class="preview-panel">
+              <div class="preview-cards">
+                <article class="activity-card" data-session-card>
+                  <div class="activity-meta">
+                    <span class="activity-pill">Ages 10–12</span>
+                    <span class="activity-time">Tuesday &bull; 4:30 – 6:00 PM</span>
+                  </div>
+                  <h3>First Touch, Dribbling &amp; 5v5 Play</h3>
+                  <p>North Valley Turf Ground (Pitch A) — Focus on close control, body feints, and teamwork in small-sided games.</p>
+                  <div class="activity-footer">
+                    <span>Coach Marco Silva</span>
+                    <button type="button" class="join-btn" data-rsvp-id="tue-dribbling">Book Session</button>
+                  </div>
+                </article>
+
+                <article class="activity-card" data-session-card>
+                  <div class="activity-meta">
+                    <span class="activity-pill">Ages 12–14</span>
+                    <span class="activity-time">Thursday &bull; 4:30 – 6:00 PM</span>
+                  </div>
+                  <h3>Passing Vision, Positioning &amp; Finishing</h3>
+                  <p>Riverside Youth Pitch (Field 2) — Midfield scanning, through balls, shooting composure, and communication.</p>
+                  <div class="activity-footer">
+                    <span>Coach Hannah Brooks</span>
+                    <button type="button" class="join-btn" data-rsvp-id="thu-vision">Book Session</button>
+                  </div>
+                </article>
+
+                <article class="activity-card" data-session-card>
+                  <div class="activity-meta">
+                    <span class="activity-pill">All Ages 10–14</span>
+                    <span class="activity-time">Saturday &bull; 9:00 – 10:45 AM</span>
+                  </div>
+                  <h3>Weekend Match Festival &amp; GK Clinic</h3>
+                  <p>Oakwood Community Stadium — Friendly 7v7 &amp; 9v9 matches, goalkeeper reflex drills, and sportsmanship circle.</p>
+                  <div class="activity-footer">
+                    <span>Coach David Okafor</span>
+                    <button type="button" class="join-btn" data-rsvp-id="sat-festival">Book Session</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===============================================================
+             TAB B: COACH PROFILES AND TRAINING INFORMATION
+             =============================================================== -->
+        <section class="academy-tab-panel" data-dash-panel="coaches">
+          <div class="section-block">
+            <div class="section-header">
+              <div>
+                <h2>Meet Your Certified Youth Coaches</h2>
+                <p>Experienced, background-checked mentors dedicated to building confident players and kind teammates.</p>
+              </div>
+            </div>
+
+            <div class="preview-cards">
+              <article class="coach-card">
+                <div class="coach-header">
+                  <div class="coach-avatar" style="background:#FF595E;">MS</div>
+                  <div>
+                    <h3>Coach Marco Silva</h3>
+                    <span class="coach-license">UEFA B Youth License &bull; 11 Yrs Exp</span>
+                  </div>
+                </div>
+                <p><strong>Specialty:</strong> Attacking Play, 1v1 Dribbling &amp; Finishing</p>
+                <p>Former semi-pro winger who specializes in helping 10–14 year olds play with joy, creativity, and courage on the ball.</p>
+                <div class="technique-drill"><strong>Coaching Focus:</strong> Equal touches on both feet, fearless 1v1s, and celebrating teammates' goals.</div>
+              </article>
+
+              <article class="coach-card">
+                <div class="coach-header">
+                  <div class="coach-avatar" style="background:#179E68;">HB</div>
+                  <div>
+                    <h3>Coach Hannah Brooks</h3>
+                    <span class="coach-license">AFC B &amp; Youth Safeguarding &bull; 9 Yrs Exp</span>
+                  </div>
+                </div>
+                <p><strong>Specialty:</strong> Midfield Vision, Passing &amp; Team Leadership</p>
+                <p>Physical education specialist who turns every session into fun decision-making games that boost football IQ and discipline.</p>
+                <div class="technique-drill"><strong>Coaching Focus:</strong> Scanning before receiving, positive vocal leadership, and respect for referees.</div>
+              </article>
+
+              <article class="coach-card">
+                <div class="coach-header">
+                  <div class="coach-avatar" style="background:#3B5BDB;">DO</div>
+                  <div>
+                    <h3>Coach David Okafor</h3>
+                    <span class="coach-license">National GK &amp; Defense Cert &bull; 12 Yrs Exp</span>
+                  </div>
+                </div>
+                <p><strong>Specialty:</strong> Defending, Goalkeeping &amp; Athletic Balance</p>
+                <p>Builds fearless defenders and shot-stoppers through safe technique, agility games, and calm communication from the back.</p>
+                <div class="technique-drill"><strong>Coaching Focus:</strong> Clean side-on jockeying, safe diving mechanics, and resilience after mistakes.</div>
+              </article>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <div class="section-header">
+              <div>
+                <h2>Training Programmes &amp; Coaching Methodology</h2>
+                <p>Age-appropriate football pathways designed specifically for children aged 10–14.</p>
+              </div>
+            </div>
+
+            <div class="feature-grid">
+              <div class="feature-card">
+                <span class="activity-pill" style="display:inline-block; margin-bottom:10px;">Ages 10–11</span>
+                <h3>Foundation Pathway</h3>
+                <p>High-touch ball mastery, fun coordination games, basic rules of play, and discovering every position in 7v7 formats.</p>
+              </div>
+
+              <div class="feature-card">
+                <span class="activity-pill" style="display:inline-block; margin-bottom:10px;">Ages 12–13</span>
+                <h3>Skill Development Pathway</h3>
+                <p>Position-specific skills, world-class techniques under pressure, combination passing, and structured 9v9 tactical awareness.</p>
+              </div>
+
+              <div class="feature-card">
+                <span class="activity-pill" style="display:inline-block; margin-bottom:10px;">Age 14</span>
+                <h3>Match-Ready Pathway</h3>
+                <p>11v11 shape and transitions, game fitness, captaincy habits, and respectful competition in weekend youth leagues.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===============================================================
+             TAB C: MY PROFILE (PERSONAL, PROGRESS, ATTENDANCE, SETTINGS)
+             =============================================================== -->
+        <section class="academy-tab-panel" data-dash-panel="profile">
+          <div class="profile-grid">
+            <!-- Left: Personal & Football Profile Card -->
+            <div class="preview-panel">
+              <div class="section-header" style="margin-bottom:14px;">
+                <div>
+                  <h2>My Football Profile</h2>
+                  <p>Your registered identity and academy details.</p>
+                </div>
+              </div>
+
+              <div id="profile-summary-box" class="profile-summary-box"></div>
+
+              <div class="attendance-box">
+                <div class="attendance-header">
+                  <div>
+                    <h3>Training Attendance &amp; Field Log</h3>
+                    <p>Log every outdoor session you attend to build your Screen-to-Field record.</p>
+                  </div>
+                  <button type="button" class="btn btn-primary" id="btn-log-session">+ Log Field Session</button>
+                </div>
+                <ul class="attendance-list" id="attendance-log-list"></ul>
+              </div>
+            </div>
+
+            <!-- Right: Character & Life-Skills Badges + Account Settings -->
+            <div style="display:flex; flex-direction:column; gap:20px;">
+              <div class="preview-panel">
+                <h2 style="font-family:var(--font-display); font-size:1.4rem; margin:0 0 6px;">Life-Skills &amp; Character Badges</h2>
+                <p style="margin:0 0 14px; font-size:0.9rem; color:var(--ink-secondary);">
+                  <strong>Play. Learn. Grow.</strong> Tap each value whenever you practice it with teammates on the field!
+                </p>
+
+                <div class="life-skills-grid" id="life-skills-grid">
+                  <button type="button" class="life-skill-btn" data-value-id="teamwork"><strong>Teamwork</strong><span>Pass &amp; lift teammates up</span></button>
+                  <button type="button" class="life-skill-btn" data-value-id="discipline"><strong>Discipline</strong><span>Arrive ready &amp; listen well</span></button>
+                  <button type="button" class="life-skill-btn" data-value-id="confidence"><strong>Confidence</strong><span>Try new skills fearlessly</span></button>
+                  <button type="button" class="life-skill-btn" data-value-id="leadership"><strong>Leadership</strong><span>Encourage others positively</span></button>
+                  <button type="button" class="life-skill-btn" data-value-id="respect"><strong>Respect</strong><span>Honor coaches, refs &amp; rivals</span></button>
+                  <button type="button" class="life-skill-btn" data-value-id="responsibility"><strong>Responsibility</strong><span>Own your gear &amp; effort</span></button>
+                  <button type="button" class="life-skill-btn" data-value-id="sportsmanship"><strong>Sportsmanship</strong><span>Win humbly, lose with grace</span></button>
+                </div>
+              </div>
+
+              <div class="preview-panel">
+                <h2 style="font-family:var(--font-display); font-size:1.4rem; margin:0 0 6px;">Account Settings</h2>
+                <p style="margin:0 0 14px; font-size:0.9rem; color:var(--ink-secondary);">Update your academy profile details anytime.</p>
+
+                <form id="profile-settings-form">
+                  <div class="form-field">
+                    <label for="set-name">Player Name</label>
+                    <input type="text" id="set-name" required />
+                  </div>
+                  <div class="quiz-grid-2">
+                    <div class="form-field">
+                      <label for="set-age">Age</label>
+                      <select id="set-age">
+                        <option value="10">10</option>
+                        <option value="11">11</option>
+                        <option value="12">12</option>
+                        <option value="13">13</option>
+                        <option value="14">14</option>
+                      </select>
+                    </div>
+                    <div class="form-field">
+                      <label for="set-ground">Academy Ground</label>
+                      <select id="set-ground">
+                        <option value="North Valley Turf Ground">North Valley Turf Ground</option>
+                        <option value="Riverside Youth Pitch">Riverside Youth Pitch</option>
+                        <option value="Oakwood Community Stadium">Oakwood Community Stadium</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="form-field">
+                    <label for="set-parent-contact">Parent / Guardian Contact</label>
+                    <input type="text" id="set-parent-contact" />
+                  </div>
+
+                  <div class="settings-actions">
+                    <button type="submit" class="btn btn-primary">Save Settings</button>
+                    <button type="button" class="btn btn-outline" id="btn-reset-registration">Register Another Player</button>
+                  </div>
+                  <p class="settings-saved-msg" id="settings-saved-msg" aria-live="polite"></p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Playground: From Screen to Field &bull; Play. Learn. Grow. Become a Better Player and a Better Person.</div>
+  </footer>
+
+  <!-- Mobile Bottom Nav -->
+  <nav class="mobile-tabbar" aria-label="Mobile navigation">
+    <a href="./index.html" class="mobile-tab" data-tab="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      Home
+    </a>
+    <a href="./rules.html" class="mobile-tab" data-tab="rules">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      Rules
+    </a>
+    <a href="./techniques.html" class="mobile-tab" data-tab="techniques">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      Skills
+    </a>
+    <a href="./academy.html" class="mobile-tab is-active" data-tab="academy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      Academy
+    </a>
+  </nav>
+
+  <script src="./js/academy.js"></script>
+</body>
+</html>
