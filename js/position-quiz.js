@@ -961,6 +961,48 @@
           </div>
         </div>
 
+        <div class="scout-share-box" aria-label="Share your Football Scout Report">
+          <div class="scout-share-header">
+            <div>
+              <span class="scout-share-kicker">Share Your Scout Report</span>
+              <h4>Show friends &amp; teammates your football position!</h4>
+            </div>
+            <div class="scout-share-utils">
+              <button type="button" class="share-util-btn" id="share-download-card">Download Card (PNG)</button>
+              <button type="button" class="share-util-btn" id="share-copy-text">Copy Result</button>
+            </div>
+          </div>
+
+          <div class="social-share-grid">
+            <button type="button" class="social-btn social-btn--whatsapp" data-share-platform="whatsapp">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m5.81 14.08c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.14.11-1.84-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.53.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.12.07.72-.17 1.4z"/></svg>
+              WhatsApp
+            </button>
+
+            <button type="button" class="social-btn social-btn--viber" data-share-platform="viber">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.4 2C6.4 2 2.5 5.4 2.5 10.3c0 2.6 1.1 4.9 3 6.4v3.8l3.5-1.9c.8.2 1.6.3 2.4.3 5 0 8.9-3.4 8.9-8.6C20.3 5.4 16.4 2 11.4 2zm4.8 11.4c-.2.6-1.1 1.1-1.6 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.5-1.1-4.1-3.6-4.3-3.8-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .5.4.2.5.7 1.7.8 1.8.1.1.1.3 0 .4-.1.2-.1.3-.2.4-.1.1-.3.3-.4.4-.1.1-.3.3-.1.5.1.3.7 1.1 1.4 1.7 1 .9 1.8 1.1 2 1.2.2.1.4.1.5-.1.2-.2.6-.7.8-1 .2-.2.3-.2.6-.1.2.1 1.5.7 1.7.8.2.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>
+              Viber
+            </button>
+
+            <button type="button" class="social-btn social-btn--discord" data-share-platform="discord">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.27 5.33C17.94 4.71 16.5 4.26 15 4a.09.09 0 0 0-.07.03c-.18.33-.39.76-.53 1.09a16.09 16.09 0 0 0-4.8 0c-.14-.34-.35-.76-.54-1.09-.01-.02-.04-.03-.07-.03-1.5.26-2.93.71-4.27 1.33-.01 0-.02.01-.03.02-2.72 4.07-3.47 8.03-3.1 11.95 0 .02.01.04.03.05 1.8 1.32 3.53 2.12 5.24 2.65.03.01.06 0 .07-.02.4-.55.76-1.13 1.07-1.74.02-.04 0-.08-.04-.09-.57-.22-1.11-.48-1.64-.78-.04-.02-.04-.08-.01-.11.11-.08.22-.17.33-.25.02-.02.05-.02.07-.01 3.44 1.57 7.15 1.57 10.55 0 .02-.01.05-.01.07.01.11.09.22.17.33.26.04.03.04.09-.01.11-.52.31-1.07.56-1.64.78-.04.01-.05.06-.04.09.32.61.68 1.19 1.07 1.74.03.01.06.02.09.01 1.72-.53 3.45-1.33 5.25-2.65.02-.01.03-.03.03-.05.44-4.53-.73-8.46-3.1-11.95-.01-.01-.02-.02-.04-.02zM8.52 14.91c-1.03 0-1.89-.95-1.89-2.12s.84-2.12 1.89-2.12c1.06 0 1.9.96 1.89 2.12 0 1.17-.84 2.12-1.89 2.12zm6.97 0c-1.03 0-1.89-.95-1.89-2.12s.84-2.12 1.89-2.12c1.06 0 1.9.96 1.89 2.12 0 1.17-.83 2.12-1.89 2.12z"/></svg>
+              Discord
+            </button>
+
+            <button type="button" class="social-btn social-btn--facebook" data-share-platform="facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+              Facebook
+            </button>
+
+            <button type="button" class="social-btn social-btn--instagram" data-share-platform="instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+              Instagram
+            </button>
+          </div>
+
+          <p class="scout-share-status" id="scout-share-status" role="status" aria-live="polite"></p>
+        </div>
+
         <div class="journey-cta-box">
           <div class="journey-cta-copy">
             <span class="journey-kicker">Academy Registered Player</span>
@@ -981,6 +1023,7 @@
     resultContainer.style.display = 'block';
 
     hydratePlayerPhotos(rec.primary.players);
+    bindScoutSharing(data, rec);
 
     const retakeBtn = document.getElementById('quiz-retake-btn');
     retakeBtn?.addEventListener('click', () => {
@@ -995,6 +1038,345 @@
       formWrapper.style.display = 'block';
       goToStep(1);
       quizRoot.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     Social Media Sharing (WhatsApp, Viber, Discord, Facebook, Instagram)
+     + Collectible PNG Scout Card Export
+     ------------------------------------------------------------------------ */
+  function getPublicShareUrl() {
+    const loc = window.location;
+    if (loc && (loc.protocol === 'https:' || (loc.protocol === 'http:' && !loc.hostname.includes('localhost') && loc.hostname !== '127.0.0.1'))) {
+      return `${loc.origin}${loc.pathname}`;
+    }
+    return 'https://milan128.github.io/playground-screen-to-field/';
+  }
+
+  function buildShareText(data, rec, style) {
+    const url = getPublicShareUrl();
+    const starNames = rec.primary.players
+      .slice(0, 3)
+      .map((p) => p.name)
+      .join(', ');
+
+    if (style === 'discord') {
+      return [
+        `⚽ **${data.name}'s Playground Football Scout Report**`,
+        `• **Best Position:** ${rec.roleFlavor} (${rec.matchPct}% Match)`,
+        `• **Backup Fit:** ${rec.secondary.shortName}`,
+        `• **Play Like:** ${starNames}`,
+        data.club ? `• **Club:** ${data.club}` : '',
+        `Find your football position on **Playground: From Screen to Field** 👉 ${url}`,
+      ]
+        .filter(Boolean)
+        .join('\n');
+    }
+
+    if (style === 'instagram') {
+      return `⚽ My Playground Football Scout Report: ${rec.roleFlavor} (${rec.matchPct}% Match)! Stars in my role: ${starNames}. Play. Learn. Grow. Find yours at ${url} #PlaygroundScreenToField #Football #YouthFootball`;
+    }
+
+    return `⚽ ${data.name}'s Football Scout Report on Playground: I matched as a ${rec.roleFlavor} (${rec.matchPct}% Match) — playing the same role as ${starNames}! Find your football position here: ${url}`;
+  }
+
+  async function copyToClipboard(text) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch (_) {}
+
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function drawRoundedRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y);
+    ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h - r);
+    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    ctx.lineTo(x + r, y + h);
+    ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+    ctx.lineTo(x, y + r);
+    ctx.quadraticCurveTo(x, y, x + r, y);
+    ctx.closePath();
+  }
+
+  function generateScoutCardBlob(data, rec) {
+    return new Promise((resolve) => {
+      const canvas = document.createElement('canvas');
+      canvas.width = 1080;
+      canvas.height = 1080;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) {
+        resolve(null);
+        return;
+      }
+
+      // Warm vibrant background
+      const bgGrad = ctx.createLinearGradient(0, 0, 1080, 1080);
+      bgGrad.addColorStop(0, '#FFFDF7');
+      bgGrad.addColorStop(0.5, '#F0FDF4');
+      bgGrad.addColorStop(1, '#EFF6FF');
+      ctx.fillStyle = bgGrad;
+      ctx.fillRect(0, 0, 1080, 1080);
+
+      // Rainbow top ribbon
+      const ribbon = ctx.createLinearGradient(0, 0, 1080, 0);
+      ribbon.addColorStop(0, '#FF595E');
+      ribbon.addColorStop(0.25, '#FFCA3A');
+      ribbon.addColorStop(0.55, '#2EB85C');
+      ribbon.addColorStop(0.8, '#1982C4');
+      ribbon.addColorStop(1, '#7209B7');
+      ctx.fillStyle = ribbon;
+      ctx.fillRect(0, 0, 1080, 22);
+
+      // Main white card
+      drawRoundedRect(ctx, 56, 62, 968, 956, 40);
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fill();
+      ctx.lineWidth = 4;
+      ctx.strokeStyle = 'rgba(24, 34, 48, 0.08)';
+      ctx.stroke();
+
+      // Colorful Playground wordmark
+      const letters = [
+        ['P', '#FF595E'], ['l', '#FF8C42'], ['a', '#F5B700'], ['y', '#2EB85C'],
+        ['g', '#00A896'], ['r', '#1982C4'], ['o', '#4361EE'], ['u', '#7209B7'],
+        ['n', '#E6399B'], ['d', '#FF6D00'],
+      ];
+      ctx.font = '700 54px "Fredoka", "Trebuchet MS", sans-serif';
+      let cursorX = 108;
+      letters.forEach(([ch, color]) => {
+        ctx.fillStyle = color;
+        ctx.fillText(ch, cursorX, 148);
+        cursorX += ctx.measureText(ch).width + 2;
+      });
+      // Colorful underline swoosh under Playground
+      ctx.beginPath();
+      ctx.moveTo(108, 160);
+      ctx.quadraticCurveTo(255, 152, 412, 158);
+      ctx.strokeStyle = ribbon;
+      ctx.lineWidth = 7;
+      ctx.lineCap = 'round';
+      ctx.stroke();
+
+      ctx.font = '700 20px "Plus Jakarta Sans", sans-serif';
+      ctx.fillStyle = '#64748B';
+      ctx.fillText('from screen to field', 110, 190);
+
+      // Match pill on top-right
+      drawRoundedRect(ctx, 748, 104, 224, 58, 29);
+      ctx.fillStyle = rec.primary.accent;
+      ctx.fill();
+      ctx.font = '800 26px "Plus Jakarta Sans", sans-serif';
+      ctx.fillStyle = '#FFFFFF';
+      ctx.textAlign = 'center';
+      ctx.fillText(`${rec.matchPct}% MATCH`, 860, 142);
+      ctx.textAlign = 'left';
+
+      // Player Name & Position
+      ctx.font = '800 24px "Plus Jakarta Sans", sans-serif';
+      ctx.fillStyle = rec.primary.accent;
+      ctx.fillText(`${data.name.toUpperCase()}'S FOOTBALL SCOUT REPORT`, 108, 255, 864);
+
+      ctx.font = '700 54px "Fredoka", "Trebuchet MS", sans-serif';
+      ctx.fillStyle = '#182230';
+      const titleText = rec.roleFlavor.length > 28 ? rec.primary.name : rec.roleFlavor;
+      ctx.fillText(titleText, 108, 326, 864);
+
+      ctx.font = '600 24px "Plus Jakarta Sans", sans-serif';
+      ctx.fillStyle = '#475467';
+      ctx.fillText(`${rec.primary.tagline}  •  Backup: ${rec.secondary.shortName}`, 108, 372, 864);
+
+      // Stylized mini pitch banner
+      drawRoundedRect(ctx, 108, 408, 864, 210, 26);
+      ctx.fillStyle = '#229954';
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,0.8)';
+      ctx.lineWidth = 4;
+      ctx.strokeRect(136, 428, 808, 170);
+      ctx.beginPath();
+      ctx.moveTo(540, 428);
+      ctx.lineTo(540, 598);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(540, 513, 38, 0, Math.PI * 2);
+      ctx.stroke();
+
+      // Primary dot on pitch
+      const px = 136 + (rec.pitchCoords.x / 300) * 808;
+      const py = 428 + (rec.pitchCoords.y / 160) * 170;
+      ctx.beginPath();
+      ctx.arc(px, py, 34, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(255,255,255,0.28)';
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(px, py, 22, 0, Math.PI * 2);
+      ctx.fillStyle = rec.primary.accent;
+      ctx.fill();
+      ctx.lineWidth = 5;
+      ctx.strokeStyle = '#FFFFFF';
+      ctx.stroke();
+      ctx.font = '800 18px "Plus Jakarta Sans", sans-serif';
+      ctx.fillStyle = '#FFFFFF';
+      ctx.textAlign = 'center';
+      ctx.fillText(rec.pitchBadge || rec.primary.code.split(' ')[0], px, py + 7);
+      ctx.textAlign = 'left';
+
+      // 6 Famous Players section
+      ctx.font = '700 26px "Fredoka", "Trebuchet MS", sans-serif';
+      ctx.fillStyle = '#182230';
+      ctx.fillText(`6 World-Famous ${rec.primary.shortName}s`, 108, 672);
+
+      rec.primary.players.slice(0, 6).forEach((pl, i) => {
+        const col = i % 2;
+        const row = Math.floor(i / 2);
+        const bx = 108 + col * 442;
+        const by = 696 + row * 78;
+        drawRoundedRect(ctx, bx, by, 422, 62, 16);
+        ctx.fillStyle = '#F8FAFC';
+        ctx.fill();
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = 'rgba(24,34,48,0.08)';
+        ctx.stroke();
+
+        ctx.font = '800 18px "Plus Jakarta Sans", sans-serif';
+        ctx.fillStyle = rec.primary.accent;
+        ctx.fillText(pl.badge, bx + 18, by + 38);
+
+        ctx.font = '700 22px "Fredoka", "Trebuchet MS", sans-serif';
+        ctx.fillStyle = '#182230';
+        ctx.fillText(pl.name, bx + 64, by + 38);
+      });
+
+      // Footer
+      ctx.font = '700 20px "Plus Jakarta Sans", sans-serif';
+      ctx.fillStyle = '#64748B';
+      ctx.fillText('Play. Learn. Grow. • milan128.github.io/playground-screen-to-field', 108, 976);
+
+      canvas.toBlob((blob) => resolve(blob), 'image/png');
+    });
+  }
+
+  function triggerBlobDownload(blob, filename) {
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1500);
+  }
+
+  function bindScoutSharing(data, rec) {
+    const statusEl = document.getElementById('scout-share-status');
+    const setStatus = (msg) => {
+      if (!statusEl) return;
+      statusEl.textContent = msg;
+      statusEl.classList.add('is-visible');
+    };
+
+    const publicUrl = getPublicShareUrl();
+    const defaultText = buildShareText(data, rec, 'default');
+    const safeNameSlug = (data.name || 'player').toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    const cardFilename = `playground-scout-${safeNameSlug}.png`;
+
+    // Download Card PNG button
+    document.getElementById('share-download-card')?.addEventListener('click', async () => {
+      const blob = await generateScoutCardBlob(data, rec);
+      if (blob) {
+        triggerBlobDownload(blob, cardFilename);
+        setStatus('Scout Card PNG downloaded! Ready to share anywhere.');
+      }
+    });
+
+    // Copy Text button
+    document.getElementById('share-copy-text')?.addEventListener('click', async () => {
+      const copied = await copyToClipboard(defaultText);
+      setStatus(copied ? 'Scout Report text & link copied to clipboard!' : 'Could not copy automatically—select and copy your result.');
+    });
+
+    // Platform buttons
+    resultContainer.querySelectorAll('[data-share-platform]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const platform = btn.dataset.sharePlatform;
+
+        if (platform === 'whatsapp') {
+          const waUrl = `https://wa.me/?text=${encodeURIComponent(defaultText)}`;
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+          setStatus('Opening WhatsApp with your Scout Report ready to send!');
+          return;
+        }
+
+        if (platform === 'viber') {
+          await copyToClipboard(defaultText);
+          const viberUrl = `viber://forward?text=${encodeURIComponent(defaultText)}`;
+          window.open(viberUrl, '_blank', 'noopener,noreferrer');
+          setStatus('Opening Viber — your Scout Report is also copied to clipboard in case you are on desktop!');
+          return;
+        }
+
+        if (platform === 'facebook') {
+          await copyToClipboard(defaultText);
+          const fbUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(publicUrl)}&quote=${encodeURIComponent(defaultText)}`;
+          window.open(fbUrl, '_blank', 'noopener,noreferrer');
+          setStatus('Opening Facebook share dialog (caption also copied to clipboard)!');
+          return;
+        }
+
+        if (platform === 'discord') {
+          const discordText = buildShareText(data, rec, 'discord');
+          await copyToClipboard(discordText);
+          setStatus('Copied Discord-formatted Scout Card! Paste it into any Discord server or DM.');
+          return;
+        }
+
+        if (platform === 'instagram') {
+          const igCaption = buildShareText(data, rec, 'instagram');
+          await copyToClipboard(igCaption);
+          const blob = await generateScoutCardBlob(data, rec);
+
+          if (blob && navigator.share && navigator.canShare) {
+            try {
+              const file = new File([blob], cardFilename, { type: 'image/png' });
+              if (navigator.canShare({ files: [file] })) {
+                await navigator.share({
+                  title: `${data.name}'s Playground Football Scout Report`,
+                  text: igCaption,
+                  files: [file],
+                });
+                setStatus('Shared your Scout Card! Caption is also copied for Instagram.');
+                return;
+              }
+            } catch (_) {
+              // Fall through to clean download if user cancels or browser restricts
+            }
+          }
+
+          if (blob) {
+            triggerBlobDownload(blob, cardFilename);
+          }
+          setStatus('Scout Card PNG saved & Instagram caption copied! Post it straight to your Story or Feed.');
+        }
+      });
     });
   }
 
