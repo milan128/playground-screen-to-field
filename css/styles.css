@@ -3300,3 +3300,262 @@ body[data-page="academy"] {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ==========================================================================
+   Clean Kid-Friendly 2x2 Front Screen Tiles & Compact More Football Fun Row
+   ========================================================================== */
+
+.home-main--clean {
+  padding: 26px 0 48px;
+}
+
+.home-hero--compact {
+  margin-bottom: 30px;
+}
+
+.kid-grid-section {
+  max-width: 860px;
+  margin: 0 auto 30px;
+}
+
+.kid-tile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.kid-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 196px;
+  padding: 28px 22px;
+  border-radius: 28px;
+  background: var(--tile-bg, #FFFFFF);
+  border: 2.5px solid var(--tile-border, var(--border-soft));
+  box-shadow: var(--shadow-md);
+  transition:
+    transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.kid-tile:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--tile-accent);
+}
+
+.kid-tile:active {
+  transform: translateY(-1px) scale(0.99);
+}
+
+.kid-tile--home {
+  --tile-bg: linear-gradient(155deg, #FFFFFF 0%, #FFF3F2 100%);
+  --tile-border: rgba(255, 89, 94, 0.22);
+  --tile-accent: #FF595E;
+  --tile-icon-bg: #FFE6E5;
+}
+
+.kid-tile--discover {
+  --tile-bg: linear-gradient(155deg, #FFFFFF 0%, #FFFBEB 100%);
+  --tile-border: rgba(245, 183, 0, 0.3);
+  --tile-accent: #E59F00;
+  --tile-icon-bg: #FEF3C7;
+}
+
+.kid-tile--training {
+  --tile-bg: linear-gradient(155deg, #FFFFFF 0%, #ECFDF3 100%);
+  --tile-border: rgba(46, 184, 92, 0.24);
+  --tile-accent: #179E68;
+  --tile-icon-bg: #D1FAE5;
+}
+
+.kid-tile--academy {
+  --tile-bg: linear-gradient(155deg, #FFFFFF 0%, #EEF4FF 100%);
+  --tile-border: rgba(59, 91, 219, 0.24);
+  --tile-accent: #3B5BDB;
+  --tile-icon-bg: #DBEAFE;
+}
+
+.kid-tile-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
+  background: var(--tile-icon-bg);
+  color: var(--tile-accent);
+  display: grid;
+  place-items: center;
+  margin-bottom: 14px;
+  box-shadow: 0 6px 14px rgba(24, 34, 48, 0.06);
+  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.kid-tile:hover .kid-tile-icon {
+  transform: scale(1.1) rotate(-3deg);
+}
+
+.kid-tile-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.kid-tile h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.6vw, 1.8rem);
+  font-weight: 700;
+  margin: 0 0 4px;
+  color: var(--ink-primary);
+  line-height: 1.15;
+}
+
+.kid-tile p {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+/* Compact More Football Fun Row */
+.more-fun-section {
+  max-width: 860px;
+  margin: 0 auto 28px;
+}
+
+.more-fun-label {
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 12px;
+}
+
+.more-fun-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.more-fun-pill {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1.5px solid var(--border-soft);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.more-fun-pill:hover {
+  transform: translateY(-2px);
+  border-color: var(--pill-color);
+  box-shadow: var(--shadow-md);
+}
+
+.more-fun-pill--rules { --pill-color: #FF595E; }
+.more-fun-pill--techniques { --pill-color: #179E68; }
+.more-fun-pill--happenings { --pill-color: #3B5BDB; }
+
+.more-fun-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--pill-color);
+  flex-shrink: 0;
+}
+
+.more-fun-pill strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  color: var(--ink-primary);
+  line-height: 1.15;
+}
+
+.more-fun-pill span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.more-fun-arrow {
+  margin-left: auto;
+  font-weight: 800;
+  color: var(--pill-color);
+}
+
+/* Compact Mission Strip */
+.mission-compact {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 20px 22px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.86);
+  border: 1.5px solid var(--border-soft);
+  text-align: center;
+}
+
+.mission-quote {
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+  font-weight: 600;
+  color: var(--ink-primary);
+  margin: 0 0 12px;
+}
+
+.values-pills--center {
+  justify-content: center;
+}
+
+/* Discover Nav Accent */
+.nav-pill.is-active[data-role="discover"] {
+  background: #FEF3C7;
+  color: #B45309;
+}
+
+.nav-dot--discover {
+  background: #E59F00;
+}
+
+.mobile-tab.is-active[data-tab="discover"] {
+  color: #D97706;
+}
+
+@media (max-width: 720px) {
+  .more-fun-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .kid-tile-grid {
+    gap: 14px;
+  }
+
+  .kid-tile {
+    min-height: 160px;
+    padding: 22px 14px;
+    border-radius: 22px;
+  }
+
+  .kid-tile-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 16px;
+    margin-bottom: 10px;
+  }
+
+  .kid-tile-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+}
