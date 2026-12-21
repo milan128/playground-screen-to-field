@@ -371,19 +371,21 @@
   });
 
   /* ------------------------------------------------------------------------
-     Initial Route Resolution
+     Initial Route Resolution (Supports direct ?tab=coaches|locations|profile)
      ------------------------------------------------------------------------ */
   const params = new URLSearchParams(window.location.search);
   const existing = getPlayerData();
+  const requestedTab = params.get('tab');
+  const validTabs = ['locations', 'coaches', 'profile'];
 
   if (params.get('register') === '1' && !(existing && existing.registered)) {
     prefillRegistration();
     showView('register');
-  } else if (existing && existing.registered) {
-    renderDashboard();
-    showView('dashboard');
   } else {
-    prefillRegistration();
-    showView('register');
+    renderDashboard();
+    if (requestedTab && validTabs.includes(requestedTab)) {
+      activateDashTab(requestedTab);
+    }
+    showView('dashboard');
   }
 })();
